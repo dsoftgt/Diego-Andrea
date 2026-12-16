@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andrea &amp; Diego · Nuestra boda</title>
-<meta name="claude:search" content="Sitio web de invitación de boda estilo country chic con portada para abrir la invitación y música de entrada, cuenta regresiva, historia, galería, ubicación con Google Maps y Waze, programa, código de vestimenta con paleta de colores, regalo y confirmación. Tonos crema, verde bosque y amarillo girasol con girasoles ilustrados, trigo, herraduras y sombrero vaquero. Bilingüe español e inglés.">
+<meta name="claude:search" content="Sitio web de invitación de boda estilo country chic con portada de sobre para abrir la invitación, cuenta regresiva, historia, galería, ubicación con Google Maps y Waze, programa, código de vestimenta con paleta de colores, regalo y confirmación. Tonos crema, verde bosque y amarillo girasol con girasoles ilustrados, trigo, herraduras y sombrero vaquero. Bilingüe español e inglés.">
 <meta property="og:title" content="Andrea &amp; Diego · 27.02.2027">
 <meta property="og:image" content="img/nosotros.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -122,7 +122,6 @@ html.js #intro{display:grid}
 <span class="hint"><span class="es">TOCA PARA ABRIR</span><span class="en">TAP TO OPEN</span></span>
 </button>
 </div>
-<audio id="song" src="audio/cancion.mp3" preload="auto"></audio>
 
 <style>
 nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:saturate(1.3) blur(12px);-webkit-backdrop-filter:saturate(1.3) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
@@ -144,12 +143,6 @@ nav.open .burger span:first-child{top:22px;transform:rotate(45deg)}nav.open .bur
 @media(max-width:1040px){.burger{display:block}
 .links{position:fixed;left:0;right:0;top:68px;height:calc(100dvh - 68px);flex-direction:column;justify-content:center;gap:4px;background:var(--paper);padding:24px;opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .3s,transform .3s,visibility .3s}
 nav.open .links{opacity:1;visibility:visible;transform:none}.links a{font-size:20px;padding:12px 0}.links .btn{margin:16px 0 0;min-height:52px;font-size:13px}}
-#mus{position:fixed;right:16px;bottom:16px;z-index:30;width:52px;height:52px;border-radius:50%;border:1px solid #2f4735;background:#2f4735;color:#f2d878;display:none;place-items:center;cursor:pointer;box-shadow:0 10px 24px -10px #2f4735aa}
-#mus.show{display:grid}
-#mus .eq{display:flex;gap:3px;align-items:flex-end;height:18px}
-#mus .eq i{width:3px;background:currentColor;border-radius:2px;height:5px}
-#mus.on .eq i{animation:eq .9s ease-in-out infinite alternate}#mus.on .eq i:nth-child(2){animation-delay:.3s}#mus.on .eq i:nth-child(3){animation-delay:.6s}
-@keyframes eq{to{height:18px}}
 </style>
 <nav id="nav"><div class="in">
 <a class="logo" href="#inicio">D &amp; A</a>
@@ -165,7 +158,6 @@ nav.open .links{opacity:1;visibility:visible;transform:none}.links a{font-size:2
 <a class="btn" href="#confirmar"><span class="es">Confirmar</span><span class="en">RSVP</span></a>
 </div>
 </div></nav>
-<button id="mus" type="button" data-es-label="Pausar o reproducir la música" data-en-label="Pause or play the music"><span class="eq"><i></i><i></i><i></i></span></button>
 
 <style>
 #inicio{position:relative;padding:28px 0 60px;background:linear-gradient(90deg,transparent 0 49.6%,color-mix(in srgb,var(--line) 40%,transparent) 50%,transparent 50.4%) 0 0/90px 100%,var(--paper2)}
@@ -514,24 +506,18 @@ footer p{margin:6px 0 0;font:14px "Cinzel",serif;letter-spacing:.2em}
 {
 const $=id=>document.getElementById(id);
 let LANG=document.documentElement.lang;
-const body=document.body,intro=$('intro'),song=$('song'),mus=$('mus');
+const body=document.body,intro=$('intro');
 
-// Portada + música de entrada (30 s)
-const fadeTo=(v,ms)=>{const a=song.volume,t0=performance.now();const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/ms));song.volume=Math.max(0,Math.min(1,a+(v-a)*k));if(k<1)requestAnimationFrame(f);};requestAnimationFrame(f);};
-const setMus=()=>mus.classList.toggle('on',!song.paused);
-song.addEventListener('play',setMus);song.addEventListener('pause',setMus);song.addEventListener('ended',setMus);
+// Portada (sobre)
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const enter=()=>{
  if(intro.classList.contains('open'))return;
- intro.classList.add('open');mus.classList.add('show');
- song.volume=0;song.currentTime=0;const p=song.play();if(p&&p.catch)p.catch(()=>{});fadeTo(.9,1500);
+ intro.classList.add('open');
  const t=reduce?0:2300;
  setTimeout(()=>{intro.classList.add('out');body.classList.add('ready');},t);
  setTimeout(()=>{intro.style.display='none';},t+1100);
 };
 $('open').addEventListener('click',enter);
-for(const a of document.querySelectorAll('.ext'))a.addEventListener('click',()=>song.pause());
-mus.addEventListener('click',()=>{if(song.paused){if(song.ended||song.currentTime>=song.duration-.2)song.currentTime=0;song.volume=.85;song.play().catch(()=>{});}else song.pause();});
 if(!document.documentElement.classList.contains('js'))body.classList.add("ready");
 
 // Programa
