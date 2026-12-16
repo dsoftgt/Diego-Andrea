@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,7 +10,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Italiana&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<script>
+// Idioma: inglés por defecto; español si el dispositivo está en español (o si la persona lo eligió)
+(function(){var l;try{l=localStorage.getItem('lang')}catch(e){}
+if(!l){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^es\b/i.test(n)?'es':'en'}
+window.LANG=l;document.documentElement.lang=l;if(l==='es')document.documentElement.classList.remove('tr');
+setTimeout(function(){document.documentElement.classList.remove('tr')},1500)})();
+</script>
 <style>
+html.tr body{opacity:0}body{transition:opacity .25s}
 :root{color-scheme:light dark;--bg:light-dark(#faf6ec,#18211b);--bg2:light-dark(#f1ead8,#202c24);--ink:light-dark(#2b3a2f,#efe8d6);--soft:light-dark(#5d6d60,#b9c2b2);--green:light-dark(#3e5a44,#9fbf9f);--deep:#2f4735;--sun:#e8c654;--sun2:light-dark(#c9a22c,#e8c654);--line:light-dark(#d9cfb6,#3a4a3e);--card:light-dark(#fffdf7,#1d2820)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -24,7 +32,10 @@ section{padding:clamp(64px,10vw,110px) 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 30px;border-radius:999px;background:var(--deep);color:#faf6ec;border:1px solid var(--deep);text-decoration:none;font:600 14px/1 "Cormorant Garamond",serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;box-shadow:0 1px 0 #ffffff26 inset,0 8px 20px -12px #2f4735;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease}
 .btn svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s ease}
 .btn:hover{background:#243a2a;transform:translateY(-2px);box-shadow:0 1px 0 #ffffff26 inset,0 16px 28px -14px #2f4735}.btn:hover svg.ar{transform:translateX(4px)}.btn:active{transform:translateY(0)}
-.btn.ghost{background:var(--card);color:var(--ink);border-color:var(--line);box-shadow:0 6px 18px -14px #2f4735}.btn.ghost:hover{border-color:var(--green);background:var(--card)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn svg{color:var(--sun)}
+.btn.sun{background:linear-gradient(180deg,#f2d878,#e2bd45);border-color:#d9b23a;color:#24382a;box-shadow:0 1px 0 #fff8 inset,0 8px 20px -12px #b8901f}.btn.sun svg{color:#2f4735}.btn.sun:hover{background:linear-gradient(180deg,#f5dd85,#e6c24c);box-shadow:0 1px 0 #fff8 inset,0 16px 28px -14px #b8901f}
+.btn.sage{background:#5f7d5f;border-color:#5f7d5f;color:#faf6ec;box-shadow:0 1px 0 #ffffff26 inset,0 8px 20px -12px #3e5a44}.btn.sage svg{color:#f2d878}.btn.sage:hover{background:#557256}
+.btn.ghost{background:var(--card);color:var(--ink);border-color:var(--line);box-shadow:0 6px 18px -14px #2f4735}.btn.ghost:hover{border-color:var(--sun2);background:var(--card)}.btn.ghost svg{color:var(--sun2)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .ph{position:relative;background:var(--bg2) center/cover no-repeat;overflow:hidden;display:grid;place-items:center;color:var(--soft);font:italic 15px "Cormorant Garamond",serif;text-align:center}
 .ph svg.f{width:56px;height:56px;opacity:.75}.ph.has span,.ph.has svg.f{display:none}
 .bl{opacity:0;scale:.25;rotate:-140deg;transition:opacity .9s ease,scale 1.3s cubic-bezier(.2,1.4,.4,1),rotate 1.3s cubic-bezier(.2,.9,.3,1);cursor:pointer}
@@ -68,7 +79,11 @@ nav .logo{font:36px/1 "Great Vibes",cursive;color:var(--green);text-decoration:n
 .links a{position:relative;color:var(--ink);text-decoration:none;font:14px "Italiana",serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 0;transition:color .25s}
 .links a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--sun2);transform:scaleX(0);transform-origin:center;transition:transform .3s ease}
 .links a:not(.btn):hover,.links a.on{color:var(--green)}.links a:not(.btn):hover::after,.links a.on::after{transform:scaleX(1)}
-.links .btn{min-height:42px;padding:0 20px;font-size:12px;color:#faf6ec;margin-left:6px}
+.links .btn{min-height:42px;padding:0 20px;font-size:12px;margin-left:6px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card);order:2;flex:none}
+.lang button{min-width:40px;height:34px;border:0;border-radius:999px;background:transparent;color:var(--soft);font:600 12px/1 "Cormorant Garamond",serif;letter-spacing:.14em;cursor:pointer;transition:background .25s,color .25s}
+.lang button[aria-pressed=true]{background:var(--sun);color:var(--deep)}
+.links{order:1}.burger{order:3}
 .burger{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:50%;background:var(--card);cursor:pointer;position:relative;flex:none}
 .burger span{position:absolute;left:14px;right:14px;height:1.5px;background:var(--ink);border-radius:2px;transition:transform .3s ease,top .3s ease}
 .burger span:first-child{top:18px}.burger span:last-child{top:26px}
@@ -82,11 +97,12 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 }
 </style>
 <nav id="nav"><div class="in">
-<a class="logo" href="#inicio" aria-label="Inicio">D &amp; A</a>
+<a class="logo" href="#inicio" aria-label="Inicio" data-en-label="Home">D &amp; A</a>
+<div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-l="en">EN</button><button type="button" data-l="es">ES</button></div>
 <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
 <div class="links" id="menu">
-<a href="#historia">Historia</a><a href="#pedida">Fotos</a><a href="#boda">La boda</a><a href="#programa">Programa</a><a href="#obsequios">Obsequios</a><a href="#detalles">Detalles</a>
-<a class="btn" href="#confirmar">Confirmar</a>
+<a href="#historia" data-i="n1">Historia</a><a href="#pedida" data-i="n2">Fotos</a><a href="#boda" data-i="n3">La boda</a><a href="#programa" data-i="n4">Programa</a><a href="#obsequios" data-i="n5">Obsequios</a><a href="#detalles" data-i="n6">Detalles</a>
+<a class="btn sun" href="#confirmar" data-i="n7">Confirmar</a>
 </div>
 </div></nav>
 
@@ -132,16 +148,16 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 <svg class="r2" viewBox="0 0 220 220" aria-hidden="true"><use href="#ramo"/></svg>
 <div class="hero">
 <div>
-<p class="kick">¡Nos casamos!</p>
+<p class="kick" data-i="h1">¡Nos casamos!</p>
 <h1>Diego López <span class="amp">&amp;</span> Andrea Maldonado</h1>
-<p class="date">27 · FEBRERO · 2027</p>
+<p class="date" data-i="h2">27 · FEBRERO · 2027</p>
 <p class="place">Bonanza La Ponderosa · Tecpán Guatemala</p>
 </div>
-<figure class="hp"><img src="img/nosotros.jpg" alt="Diego y Andrea" fetchpriority="high"></figure>
+<figure class="hp"><img src="img/nosotros.jpg" alt="Diego y Andrea" data-en-alt="Diego and Andrea" fetchpriority="high"></figure>
 </div>
 <div class="count">
-<p>Faltan para el gran día</p>
-<div class="cd" id="cd"><div><b id="d">–</b><span>días</span></div><div><b id="h">–</b><span>horas</span></div><div><b id="m">–</b><span>minutos</span></div><div><b id="s">–</b><span>segundos</span></div></div>
+<p data-i="h3">Faltan para el gran día</p>
+<div class="cd" id="cd"><div><b id="d">–</b><span data-i="c1">días</span></div><div><b id="h">–</b><span data-i="c2">horas</span></div><div><b id="m">–</b><span data-i="c3">minutos</span></div><div><b id="s">–</b><span data-i="c4">segundos</span></div></div>
 </div>
 </div>
 </div>
@@ -161,20 +177,20 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 <section id="historia">
 <div class="wrap">
 <div class="wel">
-<h2>Bienvenidos</h2>
-<p>Qué alegría tenerte aquí. Preparamos este espacio con mucho cariño para compartirte todo lo que necesitas saber sobre el día en que uniremos nuestras vidas. Esperamos celebrar contigo y que este día sea tan especial para ti como lo es para nosotros.</p>
+<h2 data-i="w1">Bienvenidos</h2>
+<p data-i="w2">Qué alegría tenerte aquí. Preparamos este espacio con mucho cariño para compartirte todo lo que necesitas saber sobre el día en que uniremos nuestras vidas. Esperamos celebrar contigo y que este día sea tan especial para ti como lo es para nosotros.</p>
 </div>
-<h2>Nuestra historia</h2>
-<p class="lead">Un capítulo que apenas comienza</p>
+<h2 data-i="s0">Nuestra historia</h2>
+<p class="lead" data-i="s00">Un capítulo que apenas comienza</p>
 <article class="story">
 <svg class="fl bl" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#flor"/></svg>
-<p>Dicen que los encuentros más bonitos no se buscan… simplemente llegan en el momento perfecto.</p>
-<p>El nuestro comenzó en Antigua Guatemala, entre calles empedradas, volcanes que nos miraban de lejos y una casa de oración donde, sin saberlo, Dios ya estaba escribiendo algo especial para los dos. Ahí nos cruzamos por primera vez: un saludo, una sonrisa, unas palabras sencillas… y algo en el corazón que no supimos explicar.</p>
-<p>Pero como toda buena historia necesita a sus cómplices, llegaron nuestros amigos. Con su cariño (y una que otra ayudadita que todavía nos hace reír), fueron acercando nuestros caminos hasta que un día, casi sin darnos cuenta, ya éramos novios.</p>
-<p>Desde entonces, la vida nos ha regalado muchas “cositas”: risas que no terminan, aventuras inesperadas, días buenos y otros no tanto, oraciones compartidas, sueños que empezamos a construir juntos y la certeza, cada vez más grande, de que queríamos caminar de la mano por el resto de nuestra vida.</p>
-<p class="pause">Y hoy, aquí estamos.</p>
-<p>Con el corazón lleno de gratitud, damos el paso más importante de nuestra historia, rodeados de las personas que han sido parte de ella: familia, amigos y seres queridos que nos han acompañado, aconsejado y amado en cada etapa.</p>
-<p class="end">Gracias por estar aquí. Gracias por ser parte de nuestro capítulo favorito… el que apenas comienza.</p>
+<p data-i="s1">Dicen que los encuentros más bonitos no se buscan… simplemente llegan en el momento perfecto.</p>
+<p data-i="s2">El nuestro comenzó en Antigua Guatemala, entre calles empedradas, volcanes que nos miraban de lejos y una casa de oración donde, sin saberlo, Dios ya estaba escribiendo algo especial para los dos. Ahí nos cruzamos por primera vez: un saludo, una sonrisa, unas palabras sencillas… y algo en el corazón que no supimos explicar.</p>
+<p data-i="s3">Pero como toda buena historia necesita a sus cómplices, llegaron nuestros amigos. Con su cariño (y una que otra ayudadita que todavía nos hace reír), fueron acercando nuestros caminos hasta que un día, casi sin darnos cuenta, ya éramos novios.</p>
+<p data-i="s4">Desde entonces, la vida nos ha regalado muchas “cositas”: risas que no terminan, aventuras inesperadas, días buenos y otros no tanto, oraciones compartidas, sueños que empezamos a construir juntos y la certeza, cada vez más grande, de que queríamos caminar de la mano por el resto de nuestra vida.</p>
+<p class="pause" data-i="s5">Y hoy, aquí estamos.</p>
+<p data-i="s6">Con el corazón lleno de gratitud, damos el paso más importante de nuestra historia, rodeados de las personas que han sido parte de ella: familia, amigos y seres queridos que nos han acompañado, aconsejado y amado en cada etapa.</p>
+<p class="end" data-i="s7">Gracias por estar aquí. Gracias por ser parte de nuestro capítulo favorito… el que apenas comienza.</p>
 <span class="sig">Diego &amp; Andrea</span>
 </article>
 </div>
@@ -186,15 +202,15 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 .gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 18px;max-width:1140px;margin:0 auto;scrollbar-width:thin}
 .gal img{flex:none;height:clamp(320px,58vh,460px);width:auto;max-width:86vw;object-fit:cover;border-radius:16px;scroll-snap-align:center;background:#3a5541}
 .galnav{display:flex;justify-content:center;gap:12px;margin-top:10px}
-.galnav button{width:52px;height:52px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff0d;color:#faf6ec;cursor:pointer;display:grid;place-items:center;transition:background .25s,border-color .25s,transform .25s}
+.galnav button{width:52px;height:52px;border-radius:50%;border:1px solid #e2bd45;background:linear-gradient(180deg,#f2d878,#e2bd45);color:#24382a;box-shadow:0 8px 20px -10px #0008;cursor:pointer;display:grid;place-items:center;transition:background .25s,border-color .25s,transform .25s}
 .galnav button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.galnav button:hover{background:#faf6ec;color:var(--deep);border-color:#faf6ec;transform:scale(1.05)}
+.galnav button:hover{background:#faf6ec;border-color:#faf6ec;transform:scale(1.08)}
 </style>
 <section id="pedida">
-<h2>La pedida de mano</h2>
-<p class="lead">El día que dijimos “sí” por primera vez</p>
-<div class="gal" id="gal"><img src="img/pedida-1.jpg" alt="La pedida de mano" loading="lazy"><img src="img/pedida-2.jpg" alt="El anillo" loading="lazy"><img src="img/pedida-3.jpg" alt="Ella dijo que sí" loading="lazy"><img src="img/pedida-4.jpg" alt="Celebrando con amigos" loading="lazy"><img src="img/pedida-5.jpg" alt="Nuestras manos" loading="lazy"><img src="img/pedida-6.jpg" alt="Entre lavandas" loading="lazy"><img src="img/pedida-7.jpg" alt="Juntos" loading="lazy"></div>
-<div class="galnav"><button id="gp" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button id="gn" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<h2 data-i="p1">La pedida de mano</h2>
+<p class="lead" data-i="p2">El día que dijimos “sí” por primera vez</p>
+<div class="gal" id="gal"><img src="img/pedida-1.jpg" alt="La pedida de mano" data-en-alt="The proposal" loading="lazy"><img src="img/pedida-2.jpg" alt="El anillo" data-en-alt="The ring" loading="lazy"><img src="img/pedida-3.jpg" alt="Ella dijo que sí" data-en-alt="She said yes" loading="lazy"><img src="img/pedida-4.jpg" alt="Celebrando con amigos" data-en-alt="Celebrating with friends" loading="lazy"><img src="img/pedida-5.jpg" alt="Nuestras manos" data-en-alt="Our hands" loading="lazy"><img src="img/pedida-6.jpg" alt="Entre lavandas" data-en-alt="Among the lavender" loading="lazy"><img src="img/pedida-7.jpg" alt="Juntos" data-en-alt="Together" loading="lazy"></div>
+<div class="galnav"><button id="gp" aria-label="Foto anterior" data-en-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button id="gn" aria-label="Foto siguiente" data-en-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 </section>
 
 <style>
@@ -221,8 +237,8 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 <div class="venue">
 <div class="vinfo">
 <h3>Bonanza La Ponderosa</h3>
-<p class="when">Sábado 27 de febrero de 2027 · 2:30 p. m.</p>
-<address>Km 86.7, Carretera Interamericana (CA-1)<br>Tecpán Guatemala, Chimaltenango<br>Guatemala</address>
+<p class="when" data-i="b1">Sábado 27 de febrero de 2027 · 2:30 p. m.</p>
+<address data-i="b2">Km 86.7, Carretera Interamericana (CA-1)<br>Tecpán Guatemala, Chimaltenango<br>Guatemala</address>
 <div class="go">
 <a class="btn ghost" href="https://waze.com/ul?q=Bonanza%20La%20Ponderosa%20Tecp%C3%A1n%20Guatemala&amp;navigate=yes" target="_blank" rel="noopener"><span class="ico" style="background:#33ccff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.3 15.6c-1-.2-1.6-.9-1.7-1.7.7-.2 1-.9 1-2C5.6 8.9 8.2 6.6 12 6.6s6.6 2.6 6.6 5.8c0 2.8-2.1 4.9-4.8 5.2h-3.4" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><circle cx="8.6" cy="17.6" r="1.5" fill="#fff"/><circle cx="15" cy="17.6" r="1.5" fill="#fff"/><circle cx="10.4" cy="10.6" r=".9" fill="#fff"/><circle cx="14.6" cy="10.6" r=".9" fill="#fff"/><path d="M10 13c1.1 1.1 3 1.1 4.1 0" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg></span>Waze</a>
 <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Bonanza%20La%20Ponderosa%20Tecp%C3%A1n%20Guatemala" target="_blank" rel="noopener"><span class="ico" style="background:#fff;box-shadow:0 0 0 1px #e3e3e3 inset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2a5.8 5.8 0 0 0-5.8 5.8c0 4.4 5.8 11.6 5.8 11.6s5.8-7.2 5.8-11.6A5.8 5.8 0 0 0 12 3.2z" fill="#ea4335"/><path d="M6.2 9c0 1.6.8 3.6 1.9 5.6L12 9z" fill="#fbbc04"/><path d="M8.1 14.6c1.7 3.1 3.9 6 3.9 6s1.8-2.2 3.4-5L12 9z" fill="#34a853"/><circle cx="12" cy="9" r="2.3" fill="#fff"/></svg></span>Google Maps</a>
@@ -230,7 +246,7 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 </div>
 <div class="vpics">
 <figure class="ph" data-src="img/lugar-1.jpg" style="margin:0"><svg class="f" aria-hidden="true"><use href="#flor"/></svg><span>Bonanza La Ponderosa</span></figure>
-<figure class="ph" data-src="img/lugar-2.jpg" style="margin:0"><svg class="f" aria-hidden="true"><use href="#flor"/></svg><span>Detalles</span></figure>
+<figure class="ph" data-src="img/lugar-2.jpg" style="margin:0"><svg class="f" aria-hidden="true"><use href="#flor"/></svg><span data-i="n6">Detalles</span></figure>
 <figure class="ph" data-src="img/lugar-3.jpg" style="margin:0"><svg class="f" aria-hidden="true"><use href="#flor"/></svg><span>Mesas en el jardín</span></figure>
 </div>
 </div>
@@ -240,19 +256,19 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 <style>
 #programa{background:var(--bg2)}
 .tl{list-style:none;margin:40px auto 0;padding:0;max-width:640px;position:relative}
-.tl::before{content:"";position:absolute;left:83px;top:12px;bottom:12px;width:2px;background:var(--line)}
-.tl li{display:grid;grid-template-columns:66px 36px 1fr;gap:16px;align-items:center;padding:12px 0}
-.tl time{font:600 21px "Cormorant Garamond",serif;color:var(--green);text-align:right;font-variant-numeric:lining-nums}
-.tl i{width:36px;height:36px;border-radius:50%;background:var(--card);border:2px solid var(--sun2);display:grid;place-items:center;position:relative;z-index:1}
-.tl i svg{width:18px;height:18px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tl{--tc:80px}.tl::before{content:"";position:absolute;left:calc(var(--tc) + 37px);top:14px;bottom:14px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:var(--tc) 44px 1fr;gap:16px;align-items:center;padding:12px 0}
+.tl time{white-space:nowrap;font:600 21px "Cormorant Garamond",serif;color:var(--green);text-align:right;font-variant-numeric:lining-nums}
+.tl i{width:44px;height:44px;border-radius:50%;background:var(--c);border:2px solid var(--c);box-shadow:0 0 0 4px var(--bg2),0 6px 14px -6px #2f473580;display:grid;place-items:center;position:relative;z-index:1}
+.tl i svg{width:22px;height:22px;stroke:var(--k);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .tl b{font:24px/1.2 "Italiana",serif}
-.tl li:last-child i{background:var(--deep);border-color:var(--deep)}.tl li:last-child i svg{stroke:var(--sun)}
+@media(max-width:480px){.tl{--tc:64px}.tl time{font-size:17px}.tl li{gap:12px}.tl::before{left:calc(var(--tc) + 34px)}}
 .tl li:last-child b{font:32px/1.1 "Great Vibes",cursive;font-weight:400;color:var(--green)}
 </style>
 <section id="programa">
 <div class="wrap">
-<h2>Programa</h2>
-<p class="lead">Así viviremos juntos este día</p>
+<h2 data-i="n4">Programa</h2>
+<p class="lead" data-i="r1">Así viviremos juntos este día</p>
 <ol class="tl" id="tl"></ol>
 </div>
 </section>
@@ -262,41 +278,41 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 .gift .ph{aspect-ratio:4/5;border-radius:22px}
 .gift .q{font:italic 500 clamp(24px,3.4vw,30px)/1.3 "Cormorant Garamond",serif;color:var(--green);margin:0 0 18px}
 .bank{margin:26px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
-.bank h3{margin:0 0 10px;font:24px "Italiana",serif;color:var(--green)}
+.bank{border-top:4px solid var(--sun)}.bank h3{margin:0 0 10px;font:24px "Italiana",serif;color:var(--green)}
 .bank dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0 0 16px}
 .bank dt{color:var(--soft)}.bank dd{margin:0;font-weight:500;border-bottom:1px dashed var(--line);min-height:1.6em}
 .bank .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .bank .ok{font-size:15px;color:var(--green)}
 .cash{display:flex;gap:14px;align-items:flex-start;margin-top:16px;padding:16px 20px;border-radius:16px;background:color-mix(in srgb,var(--sun) 22%,var(--bg))}
-.cash svg{width:30px;height:30px;flex:none;stroke:var(--green);fill:none;stroke-width:1.6}
+.cash svg{width:44px;height:44px;flex:none;padding:9px;border-radius:50%;background:#2f4735;stroke:#e8c654;fill:none;stroke-width:1.8}
 .min{display:inline-block;margin-top:18px;font:21px "Italiana",serif;color:var(--green)}
 .min b{font:600 32px "Cormorant Garamond",serif;color:var(--sun2)}
 @media(max-width:760px){.gift{grid-template-columns:1fr}.gift .ph{max-width:360px;width:100%;margin:0 auto}}
 </style>
 <section id="obsequios">
 <div class="wrap">
-<h2>Obsequios</h2>
+<h2 data-i="n5">Obsequios</h2>
 <div class="gift">
 <figure class="ph" data-src="img/obsequios.jpg" style="margin:0"><svg class="f" aria-hidden="true"><use href="#flor"/></svg><span>Su foto juntos</span></figure>
 <div>
-<p class="q">Tu presencia es, sin duda, el mejor regalo que podemos recibir.</p>
-<p>Si deseas tener un detalle con nosotros, hemos decidido iniciar esta nueva etapa con un fondo en efectivo que nos ayude a construir nuestros próximos sueños.</p>
-<p>Agradecemos profundamente tu cariño y generosidad.</p>
+<p class="q" data-i="g1">Tu presencia es, sin duda, el mejor regalo que podemos recibir.</p>
+<p data-i="g2">Si deseas tener un detalle con nosotros, hemos decidido iniciar esta nueva etapa con un fondo en efectivo que nos ayude a construir nuestros próximos sueños.</p>
+<p data-i="g3">Agradecemos profundamente tu cariño y generosidad.</p>
 <div class="bank">
-<h3>Depósito o transferencia</h3>
+<h3 data-i="g4">Depósito o transferencia</h3>
 <dl>
-<dt>Banco</dt><dd id="bk-banco"></dd>
-<dt>Tipo de cuenta</dt><dd id="bk-tipo"></dd>
-<dt>No. de cuenta</dt><dd id="bk-num"></dd>
-<dt>A nombre de</dt><dd id="bk-nombre"></dd>
+<dt data-i="g5">Banco</dt><dd id="bk-banco"></dd>
+<dt data-i="g6">Tipo de cuenta</dt><dd id="bk-tipo"></dd>
+<dt data-i="g7">No. de cuenta</dt><dd id="bk-num"></dd>
+<dt data-i="g8">A nombre de</dt><dd id="bk-nombre"></dd>
 </dl>
-<div class="row"><button class="btn ghost" id="copy" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>Copiar cuenta</button><span class="ok" id="copyok" aria-live="polite"></span></div>
+<div class="row"><button class="btn sage" id="copy" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg data-i="g9">Copiar cuenta</button><span class="ok" id="copyok" aria-live="polite"></span></div>
 </div>
 <div class="cash">
 <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="8" width="26" height="17" rx="2"/><path d="M3 9l13 9 13-9"/></svg>
-<div><b>Sobres en efectivo</b><br>También tendremos un buzón para sobres el día del evento.</div>
+<div data-i="g10"><b>Sobres en efectivo</b><br>También tendremos un buzón para sobres el día del evento.</div>
 </div>
-<p class="min">Aporte mínimo: <b>Q250</b></p>
+<p class="min" data-i="g11">Aporte mínimo: <b>Q250</b></p>
 </div>
 </div>
 </div>
@@ -307,7 +323,8 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 #detalles h2{color:#faf6ec}#detalles .lead{color:#cfd9c7}
 .faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
 .faq article{background:#faf6ec;color:#2b3a2f;border-radius:20px;padding:26px 26px 22px}
-.faq svg.ic{width:40px;height:40px;stroke:#3e5a44;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.faq .badge{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--c);box-shadow:0 8px 18px -10px #2f4735aa}
+.faq svg.ic{width:32px;height:32px;stroke:var(--k);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .faq h3{font:24px/1.2 "Italiana",serif;letter-spacing:.02em;margin:10px 0 8px;color:#3e5a44}
 .faq p{margin:0 0 .7em;font-size:18px}
 .faq .big{font:30px "Italiana",serif;letter-spacing:.08em;color:#c9a22c;margin:0 0 .3em}
@@ -319,40 +336,40 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 </style>
 <section id="detalles">
 <div class="wrap">
-<h2>Detalles para ti</h2>
-<p class="lead">Todo lo que necesitas saber para disfrutar sin preocupaciones</p>
+<h2 data-i="d0">Detalles para ti</h2>
+<p class="lead" data-i="d00">Todo lo que necesitas saber para disfrutar sin preocupaciones</p>
 <div class="faq">
 <article>
-<svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34V18"/><path d="M20 22c-6 0-10-4-10-10 6 0 10 4 10 10z"/><path d="M20 26c5 0 9-3.5 9-9-5 0-9 3.5-9 9z"/><path d="M8 34h24"/></svg>
-<h3>¿Cómo es el lugar?</h3>
-<p>Nos casamos en un jardín, rodeados de naturaleza.</p>
-<p>Hay espacios cómodos para caminar, pero al ser al aire libre, te recomendamos usar calzado adecuado para disfrutar sin complicaciones.</p>
+<span class="badge" style="--c:#e8c654;--k:#2f4735"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34V18"/><path d="M20 22c-6 0-10-4-10-10 6 0 10 4 10 10z"/><path d="M20 26c5 0 9-3.5 9-9-5 0-9 3.5-9 9z"/><path d="M8 34h24"/></svg></span>
+<h3 data-i="d1">¿Cómo es el lugar?</h3>
+<p data-i="d2">Nos casamos en un jardín, rodeados de naturaleza.</p>
+<p data-i="d3">Hay espacios cómodos para caminar, pero al ser al aire libre, te recomendamos usar calzado adecuado para disfrutar sin complicaciones.</p>
 </article>
 <article>
-<svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="6"/><path d="M16 29V12h6a5 5 0 0 1 0 10h-6"/></svg>
-<h3>¿Hay parqueo disponible?</h3>
-<p>El lugar cuenta con parqueo amplio y totalmente gratuito.</p>
-<p>Puedes llegar con tranquilidad.</p>
+<span class="badge" style="--c:#5f7d5f;--k:#faf6ec"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="6"/><path d="M16 29V12h6a5 5 0 0 1 0 10h-6"/></svg></span>
+<h3 data-i="d4">¿Hay parqueo disponible?</h3>
+<p data-i="d5">El lugar cuenta con parqueo amplio y totalmente gratuito.</p>
+<p data-i="d6">Puedes llegar con tranquilidad.</p>
 </article>
 <article>
-<svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M14 6l6 5 6-5 7 5-3 7-3-1v17H13V17l-3 1-3-7z"/></svg>
-<h3>Código de vestimenta</h3>
-<p class="big">Elegante</p>
-<p>Nos encantará verte en tonos oscuros, que aportan elegancia y armonía a la celebración.</p>
+<span class="badge" style="--c:#2f4735;--k:#e8c654"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M14 6l6 5 6-5 7 5-3 7-3-1v17H13V17l-3 1-3-7z"/></svg></span>
+<h3 data-i="d7">Código de vestimenta</h3>
+<p class="big" data-i="d8">Elegante</p>
+<p data-i="d9">Nos encantará verte en tonos oscuros, que aportan elegancia y armonía a la celebración.</p>
 <div class="sw" aria-label="Tonos sugeridos: negro, azul marino, verde bosque, vino, gris oscuro. Evitar: blanco y beige"><span style="background:#1c1c1e"></span><span style="background:#1f2c4a"></span><span style="background:#243d2c"></span><span style="background:#5a1f2a"></span><span style="background:#3d3d42"></span><span class="no" style="background:#fff"></span><span class="no" style="background:#e8dcc3"></span></div>
-<p>Te pedimos evitar blancos, beige y tonos similares.</p>
+<p data-i="d10">Te pedimos evitar blancos, beige y tonos similares.</p>
 </article>
 <article>
-<svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M27 12a7 7 0 0 0-13 2 6 6 0 0 0-1 12h14a7 7 0 0 0 0-14z"/><path d="M14 31l-1 3M20 31l-1 3M26 31l-1 3"/></svg>
-<h3>¿Clima?</h3>
-<p>El clima suele ser fresco, sobre todo al caer la tarde.</p>
-<p>Un abrigo ligero puede ser tu mejor aliado para disfrutar toda la velada.</p>
+<span class="badge" style="--c:#c9a22c;--k:#fffdf7"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M27 12a7 7 0 0 0-13 2 6 6 0 0 0-1 12h14a7 7 0 0 0 0-14z"/><path d="M14 31l-1 3M20 31l-1 3M26 31l-1 3"/></svg></span>
+<h3 data-i="d11">¿Clima?</h3>
+<p data-i="d12">El clima suele ser fresco, sobre todo al caer la tarde.</p>
+<p data-i="d13">Un abrigo ligero puede ser tu mejor aliado para disfrutar toda la velada.</p>
 </article>
 <article>
-<svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 33s-12-7-12-16a6.5 6.5 0 0 1 12-3.5A6.5 6.5 0 0 1 32 17c0 9-12 16-12 16z"/></svg>
-<h3>Niños pequeños</h3>
-<p>Sabemos lo especiales que son los pequeños y cuánto los queremos, pero para esta ocasión hemos optado por una celebración solo para adultos.</p>
-<p>Gracias por tu comprensión y por ser parte de este momento.</p>
+<span class="badge" style="--c:#dfe7d6;--k:#3e5a44"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 33s-12-7-12-16a6.5 6.5 0 0 1 12-3.5A6.5 6.5 0 0 1 32 17c0 9-12 16-12 16z"/></svg></span>
+<h3 data-i="d14">Niños pequeños</h3>
+<p data-i="d15">Sabemos lo especiales que son los pequeños y cuánto los queremos, pero para esta ocasión hemos optado por una celebración solo para adultos.</p>
+<p data-i="d16">Gracias por tu comprensión y por ser parte de este momento.</p>
 </article>
 </div>
 </div>
@@ -373,9 +390,9 @@ footer p{margin:8px 0 0;font:16px "Italiana",serif;letter-spacing:.2em}
 <div class="wrap">
 <div class="box">
 <svg class="r bl" viewBox="0 0 220 220" aria-hidden="true"><use href="#ramo"/></svg>
-<h2>Confirma tu asistencia</h2>
-<p>Nos ayudarías muchísimo confirmando tu asistencia lo antes posible. ¡Te esperamos!</p>
-<a class="btn" href="https://form.typeform.com/to/yqP9QV8t" target="_blank" rel="noopener">Confirmar asistencia<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<h2 data-i="f1">Confirma tu asistencia</h2>
+<p data-i="f2">Nos ayudarías muchísimo confirmando tu asistencia lo antes posible. ¡Te esperamos!</p>
+<a class="btn" href="https://form.typeform.com/to/yqP9QV8t" target="_blank" rel="noopener"><span data-i="f3">Confirmar asistencia</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
 </div>
 </section>
@@ -391,9 +408,10 @@ footer p{margin:8px 0 0;font:16px "Italiana",serif;letter-spacing:.2em}
 const banco={banco:"",tipo:"",num:"",nombre:""};
 for(const k in banco){const el=document.getElementById('bk-'+k);if(el)el.textContent=banco[k];}
 const ok=document.getElementById('copyok');
+const MSG={es:{soon:'Número de cuenta disponible pronto',ok:'¡Copiado!',copy:'Cópialo: ',open:'Abrir menú',close:'Cerrar menú',title:'Andrea & Diego · Nuestra boda'},en:{soon:'Account number coming soon',ok:'Copied!',copy:'Copy it: ',open:'Open menu',close:'Close menu',title:'Andrea & Diego · Our wedding'}};
 document.getElementById('copy').addEventListener('click',async()=>{
- if(!banco.num){ok.textContent='Número de cuenta disponible pronto';return;}
- try{await navigator.clipboard.writeText(banco.num);ok.textContent='¡Copiado!';}catch(e){ok.textContent='Cópialo: '+banco.num;}
+ const m=MSG[LANG];if(!banco.num){ok.textContent=m.soon;return;}
+ try{await navigator.clipboard.writeText(banco.num);ok.textContent=m.ok;}catch(e){ok.textContent=m.copy+banco.num;}
 });
 
 const ic={
@@ -405,8 +423,8 @@ const ic={
  juegos:'<path d="M12 21c-4 0-7-3-7-7 0-3 2-5 4-6 0 2 1 3 3 3s3-1 3-3c2 1 4 3 4 6 0 4-3 7-7 7z"/><path d="M12 11V4"/>',
  vida:'<path d="M12 20s-7-4.2-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.8 12 20 12 20z"/>'
 };
-const prog=[['2:30','Llegada de los invitados','llegada'],['3:00','Ceremonia','ceremonia'],['4:30','Cóctel y boquitas','coctel'],['5:00','Hora de baile','baile'],['6:30','Cena','cena'],['7:30','Juegos y lanzamiento del ramo','juegos'],['8:30','Comienza una vida juntos','vida']];
-document.getElementById('tl').innerHTML=prog.map(([t,n,k])=>`<li><time>${t} pm</time><i><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg></i><b>${n}</b></li>`).join('');
+const prog=[['2:30','Llegada de los invitados','Guest arrival','llegada','#e8c654','#2f4735'],['3:00','Ceremonia','Ceremony','ceremonia','#5f7d5f','#faf6ec'],['4:30','Cóctel y boquitas','Cocktail hour','coctel','#c9a22c','#fffdf7'],['5:00','Hora de baile','Let’s dance','baile','#2f4735','#e8c654'],['6:30','Cena','Dinner','cena','#e8c654','#2f4735'],['7:30','Juegos y lanzamiento del ramo','Games & bouquet toss','juegos','#5f7d5f','#faf6ec'],['8:30','Comienza una vida juntos','A life together begins','vida','#2f4735','#e8c654']];
+const renderProg=l=>{document.getElementById('tl').innerHTML=prog.map(([t,es,en,k,c,f])=>`<li><time>${t} pm</time><i style="--c:${c};--k:${f}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg></i><b>${l==='en'?en:es}</b></li>`).join('');};
 
 // Fotos: se muestran solas cuando existan los archivos en img/
 for(const f of document.querySelectorAll('.ph[data-src]')){
@@ -421,7 +439,7 @@ gal.tabIndex=0;gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1
 
 // Menú
 const nav=document.getElementById('nav'),bg=document.getElementById('burger');
-const setMenu=o=>{nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú');};
+const setMenu=o=>{nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?MSG[LANG].close:MSG[LANG].open);};
 bg.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
 for(const l of document.querySelectorAll('#menu a'))l.addEventListener('click',()=>setMenu(false));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
@@ -434,6 +452,23 @@ for(const l of links){const t=document.querySelector(l.getAttribute('href'));if(
 const bloom=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');bloom.unobserve(e.target);}},{threshold:.4});
 for(const f of document.querySelectorAll('.bl'))bloom.observe(f);
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)for(const v of document.querySelectorAll('svg'))v.pauseAnimations&&v.pauseAnimations();
+
+// Idiomas
+const EN={"n1": "Our story", "n2": "Photos", "n3": "The wedding", "n4": "Schedule", "n5": "Gifts", "n6": "Details", "n7": "RSVP", "h1": "We’re getting married!", "h2": "FEBRUARY · 27 · 2027", "h3": "Counting down to the big day", "c1": "days", "c2": "hours", "c3": "minutes", "c4": "seconds", "w1": "Welcome", "w2": "We’re so happy you’re here. We made this little corner with lots of love to share everything you need to know about the day we join our lives. We can’t wait to celebrate with you, and we hope this day is as special for you as it is for us.", "s0": "Our story", "s00": "A chapter that is just beginning", "s1": "They say the most beautiful encounters aren’t searched for… they simply arrive at the perfect moment.", "s2": "Ours began in Antigua Guatemala, among cobblestone streets, volcanoes watching us from afar and a house of prayer where, without knowing it, God was already writing something special for the two of us. That’s where we first crossed paths: a hello, a smile, a few simple words… and something in our hearts we couldn’t explain.", "s3": "But every good story needs its accomplices, and so came our friends. With their love (and a little nudge here and there that still makes us laugh), they kept bringing our paths closer until one day, almost without noticing, we were a couple.", "s4": "Since then, life has given us so many little gifts: endless laughter, unexpected adventures, good days and not-so-good ones, shared prayers, dreams we began building together, and the ever-growing certainty that we wanted to walk hand in hand for the rest of our lives.", "s5": "And today, here we are.", "s6": "With hearts full of gratitude, we take the most important step of our story, surrounded by the people who have been part of it: family, friends and loved ones who have walked with us, guided us and loved us through every season.", "s7": "Thank you for being here. Thank you for being part of our favorite chapter… the one that is just beginning.", "p1": "The proposal", "p2": "The day we first said “yes”", "b1": "Saturday, February 27, 2027 · 2:30 p.m.", "b2": "Km 86.7, Inter-American Highway (CA-1)<br>Tecpán Guatemala, Chimaltenango<br>Guatemala", "r1": "How we’ll spend this day together", "g1": "Your presence is, without a doubt, the best gift we could ever receive.", "g2": "If you’d like to give us something, we’ve decided to begin this new chapter with a cash fund that will help us build our next dreams.", "g3": "We are deeply grateful for your love and generosity.", "g4": "Bank deposit or transfer", "g5": "Bank", "g6": "Account type", "g7": "Account number", "g8": "Account holder", "g9": "Copy account", "g10": "<b>Cash envelopes</b><br>We’ll also have an envelope box at the celebration.", "g11": "Minimum gift: <b>Q250</b>", "d0": "Details for you", "d00": "Everything you need to know to enjoy the day worry-free", "d1": "What is the venue like?", "d2": "We’re getting married in a garden, surrounded by nature.", "d3": "There are comfortable areas to walk, but since it’s outdoors, we recommend suitable footwear so you can enjoy it with ease.", "d4": "Is there parking?", "d5": "The venue has plenty of parking, completely free.", "d6": "Come and go with peace of mind.", "d7": "Dress code", "d8": "Formal", "d9": "We’d love to see you in dark tones, which bring elegance and harmony to the celebration.", "d10": "Please avoid white, beige and similar shades.", "d11": "Weather?", "d12": "It’s usually cool, especially as the evening sets in.", "d13": "A light jacket may be your best friend for enjoying the whole evening.", "d14": "Little ones", "d15": "We know how special little ones are and how much we love them, but for this occasion we’ve chosen an adults-only celebration.", "d16": "Thank you for understanding and for being part of this moment.", "f1": "Kindly RSVP", "f2": "It would help us so much if you confirm your attendance as soon as possible. We can’t wait to see you!", "f3": "Confirm attendance"};
+const tEls=[...document.querySelectorAll('[data-i]')],ES={};for(const e of tEls)ES[e.dataset.i]=e.innerHTML;
+const aEls=[...document.querySelectorAll('[data-en-alt],[data-en-label]')];for(const e of aEls){e.dataset.esAlt=e.getAttribute('alt')||'';e.dataset.esLabel=e.getAttribute('aria-label')||'';}
+const setLang=(l,save)=>{
+ LANG=l;document.documentElement.lang=l;document.title=MSG[l].title;
+ for(const e of tEls)e.innerHTML=(l==='en'?EN:ES)[e.dataset.i];
+ for(const e of aEls){if(e.dataset.enAlt)e.alt=l==='en'?e.dataset.enAlt:e.dataset.esAlt;if(e.dataset.enLabel)e.setAttribute('aria-label',l==='en'?e.dataset.enLabel:e.dataset.esLabel);}
+ bg.setAttribute('aria-label',nav.classList.contains('open')?MSG[l].close:MSG[l].open);
+ for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===l);
+ renderProg(l);ok.textContent='';
+ if(save)try{localStorage.setItem('lang',l)}catch(e){}
+ document.documentElement.classList.remove('tr');
+};
+for(const b of document.querySelectorAll('.lang button'))b.addEventListener('click',()=>setLang(b.dataset.l,true));
+setLang(LANG);
 
 // Pétalos del hero
 const pet=document.getElementById('petals');
