@@ -27,7 +27,10 @@ section{padding:clamp(64px,10vw,110px) 0}
 .btn.ghost{background:var(--card);color:var(--ink);border-color:var(--line);box-shadow:0 6px 18px -14px #2f4735}.btn.ghost:hover{border-color:var(--green);background:var(--card)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .ph{position:relative;background:var(--bg2) center/cover no-repeat;overflow:hidden;display:grid;place-items:center;color:var(--soft);font:italic 15px "Cormorant Garamond",serif;text-align:center}
 .ph svg.f{width:56px;height:56px;opacity:.75}.ph.has span,.ph.has svg.f{display:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.bl{opacity:0;scale:.25;rotate:-140deg;transition:opacity .9s ease,scale 1.3s cubic-bezier(.2,1.4,.4,1),rotate 1.3s cubic-bezier(.2,.9,.3,1);cursor:pointer}
+.bl.in{opacity:1;scale:1;rotate:0deg}.bl.in:hover{scale:1.14;rotate:30deg;transition-duration:.6s}
+.ph svg.f{animation:breathe 4s ease-in-out infinite}@keyframes breathe{50%{scale:1.12;rotate:20deg}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.bl{opacity:1;scale:1;rotate:0deg}}
 </style>
 </head>
 <body>
@@ -36,19 +39,22 @@ section{padding:clamp(64px,10vw,110px) 0}
 <symbol id="flor" viewBox="-50 -50 100 100">
 <g fill="#ecd06a" stroke="#c9a22c" stroke-width=".8">
 <ellipse rx="9" ry="27" cy="-24"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(30)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(60)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(90)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(120)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(150)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(180)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(210)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(240)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(270)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(300)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(330)"/>
+<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
 </g>
-<circle r="15" fill="#4a5f3f"/><circle r="10" fill="#2f4735"/><circle r="4" fill="#6b8a5a"/>
+<g><circle r="15" fill="#4a5f3f"/><circle r="10" fill="#2f4735"/><circle r="4" fill="#6b8a5a"/>
+<circle r="7" fill="none" stroke="#8fae6e" stroke-width="1" stroke-dasharray="1.5 2.5"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/></circle>
+<animateTransform attributeName="transform" type="scale" values="1;1.1;1" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.6s" repeatCount="indefinite"/></g>
 </symbol>
 <symbol id="hoja" viewBox="0 0 120 40"><path d="M2 20 Q60 -12 118 20 Q60 52 2 20Z" fill="#5f7d5f"/><path d="M4 20 H114" stroke="#3e5a44" stroke-width="1.5"/></symbol>
 <symbol id="ramo" viewBox="0 0 220 220">
-<use href="#hoja" x="60" y="120" width="140" height="44" transform="rotate(-35 130 142)"/>
-<use href="#hoja" x="20" y="60" width="130" height="40" transform="rotate(40 85 80)"/>
+<g transform="rotate(-35 130 142)"><g><use href="#hoja" x="60" y="120" width="140" height="44"/><animateTransform attributeName="transform" type="rotate" values="-4 60 142;4 60 142;-4 60 142" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="4.6s" repeatCount="indefinite"/></g></g>
+<g transform="rotate(40 85 80)"><g><use href="#hoja" x="20" y="60" width="130" height="40"/><animateTransform attributeName="transform" type="rotate" values="-5 20 80;5 20 80;-5 20 80" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="5.8s" repeatCount="indefinite"/></g></g>
 <use href="#hoja" x="90" y="40" width="110" height="34" transform="rotate(-70 145 57)"/>
 <path d="M30 200 Q90 120 170 30" stroke="#3e5a44" stroke-width="2" fill="none"/>
 <path d="M60 205 Q110 150 200 120" stroke="#3e5a44" stroke-width="1.6" fill="none"/>
-<use href="#flor" x="20" y="20" width="110" height="110"/>
-<use href="#flor" x="105" y="85" width="80" height="80"/>
-<use href="#flor" x="0" y="120" width="62" height="62"/>
+<g><use href="#flor" x="20" y="20" width="110" height="110"/><animateTransform attributeName="transform" type="rotate" values="-6 75 75;6 75 75;-6 75 75" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="5.2s" repeatCount="indefinite"/></g>
+<g><use href="#flor" x="105" y="85" width="80" height="80"/><animateTransform attributeName="transform" type="rotate" values="-9 145 125;9 145 125;-9 145 125" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="4.1s" repeatCount="indefinite"/></g>
+<g><use href="#flor" x="0" y="120" width="62" height="62"/><animateTransform attributeName="transform" type="rotate" values="-12 31 151;12 31 151;-12 31 151" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.4s" repeatCount="indefinite"/></g>
 </symbol>
 </defs>
 </svg>
@@ -105,7 +111,7 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 @keyframes fall{0%{transform:translate3d(0,-40px,0) rotate(0)}50%{transform:translate3d(var(--x),50vh,0) rotate(220deg)}100%{transform:translate3d(calc(var(--x) * -.6),105vh,0) rotate(420deg)}}
 .hero .kick,.hero h1,.hero .date,.hero .place,.hero .hp,.count{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}
 .hero .kick{animation-delay:.15s}.hero h1{animation-delay:.3s}.hero .date{animation-delay:.5s}.hero .place{animation-delay:.62s}.hero .hp{animation-delay:.1s}.count{animation-delay:.8s}
-.arch .r1{transform-origin:20% 30%;animation:sway 6s ease-in-out infinite alternate}.arch .r2 use{transform-box:fill-box;transform-origin:center;animation:sway 7s ease-in-out infinite alternate-reverse}
+.arch .r1,.arch .r2{animation:bloomin 1.6s cubic-bezier(.2,1.2,.4,1) .2s both}@keyframes bloomin{from{opacity:0;scale:.4}}
 .petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
 .petals i{position:absolute;top:0;width:var(--s);height:calc(var(--s) * 1.8);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:linear-gradient(#f3dc7d,#d9b23a);opacity:.75;animation:fall var(--d) linear var(--w) infinite both}
 @media (prefers-reduced-motion:reduce){.petals{display:none}}
@@ -161,7 +167,7 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 <h2>Nuestra historia</h2>
 <p class="lead">Un capítulo que apenas comienza</p>
 <article class="story">
-<svg class="fl" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#flor"/></svg>
+<svg class="fl bl" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#flor"/></svg>
 <p>Dicen que los encuentros más bonitos no se buscan… simplemente llegan en el momento perfecto.</p>
 <p>El nuestro comenzó en Antigua Guatemala, entre calles empedradas, volcanes que nos miraban de lejos y una casa de oración donde, sin saberlo, Dios ya estaba escribiendo algo especial para los dos. Ahí nos cruzamos por primera vez: un saludo, una sonrisa, unas palabras sencillas… y algo en el corazón que no supimos explicar.</p>
 <p>Pero como toda buena historia necesita a sus cómplices, llegaron nuestros amigos. Con su cariño (y una que otra ayudadita que todavía nos hace reír), fueron acercando nuestros caminos hasta que un día, casi sin darnos cuenta, ya éramos novios.</p>
@@ -359,13 +365,14 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 #confirmar p{max-width:460px;margin:0 auto 26px}
 #confirmar .btn{min-height:58px;padding:0 38px;font-size:15px}
 footer{text-align:center;padding:50px 20px 60px;background:var(--bg2);color:var(--soft)}
+footer .ff{display:block;width:64px;height:64px;margin:0 auto 10px}
 footer .n{font:clamp(44px,8vw,64px)/1 "Great Vibes",cursive;color:var(--green);display:block}
 footer p{margin:8px 0 0;font:16px "Italiana",serif;letter-spacing:.2em}
 </style>
 <section id="confirmar">
 <div class="wrap">
 <div class="box">
-<svg class="r" viewBox="0 0 220 220" aria-hidden="true"><use href="#ramo"/></svg>
+<svg class="r bl" viewBox="0 0 220 220" aria-hidden="true"><use href="#ramo"/></svg>
 <h2>Confirma tu asistencia</h2>
 <p>Nos ayudarías muchísimo confirmando tu asistencia lo antes posible. ¡Te esperamos!</p>
 <a class="btn" href="https://form.typeform.com/to/yqP9QV8t" target="_blank" rel="noopener">Confirmar asistencia<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -373,6 +380,7 @@ footer p{margin:8px 0 0;font:16px "Italiana",serif;letter-spacing:.2em}
 </div>
 </section>
 <footer>
+<svg class="ff bl" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#flor"/></svg>
 <span class="n">Diego &amp; Andrea</span>
 <p>27 · 02 · 2027 · TECPÁN GUATEMALA</p>
 </footer>
@@ -421,6 +429,11 @@ const onScroll=()=>nav.classList.toggle('sc',scrollY>8);onScroll();addEventListe
 const links=[...document.querySelectorAll('#menu a:not(.btn)')];
 const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){for(const l of links)l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id);}},{rootMargin:'-45% 0px -50% 0px'});
 for(const l of links){const t=document.querySelector(l.getAttribute('href'));if(t)spy.observe(t);}
+
+// Girasoles que florecen al aparecer
+const bloom=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');bloom.unobserve(e.target);}},{threshold:.4});
+for(const f of document.querySelectorAll('.bl'))bloom.observe(f);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)for(const v of document.querySelectorAll('svg'))v.pauseAnimations&&v.pauseAnimations();
 
 // Pétalos del hero
 const pet=document.getElementById('petals');
