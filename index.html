@@ -71,7 +71,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <g><use href="#flor" x="0" y="120" width="62" height="62"/><animateTransform attributeName="transform" type="rotate" values="-12 31 151;12 31 151;-12 31 151" dur="3.4s" repeatCount="indefinite"/></g>
 </symbol>
 <symbol id="herradura" viewBox="0 0 100 100"><path d="M27 14C10 38 12 76 50 88 88 76 90 38 73 14" fill="none" stroke="#8a5a32" stroke-width="14" stroke-linecap="round"/><path d="M27 14C10 38 12 76 50 88 88 76 90 38 73 14" fill="none" stroke="#b8803f" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 9"/><path d="M18 14h18M64 14h18" stroke="#6a4222" stroke-width="5" stroke-linecap="round"/></symbol>
-<symbol id="bota" viewBox="0 0 100 110"><path d="M28 4h36l-3 58c12 3 27 8 33 17 4 7 1 13-7 13H22c-6 0-8-6-6-12l8-18z" fill="#8a5a32"/><path d="M28 4h36l-1 10H28z" fill="#6e4426"/><path d="M34 20q12 8 24 0M34 32q12 8 24 0M36 44q10 7 20 0" stroke="#d9b07a" stroke-width="1.6" fill="none"/><path d="M20 92h74" stroke="#5a3a22" stroke-width="2"/><rect x="18" y="92" width="16" height="12" rx="2" fill="#4a2c18"/></symbol>
 <symbol id="sombrero" viewBox="0 0 200 110"><path d="M8 66Q50 92 100 76Q150 92 192 66Q186 100 100 102Q14 100 8 66Z" fill="#8a5a32"/><path d="M8 66Q50 92 100 76Q150 92 192 66" fill="none" stroke="#5e3a1e" stroke-width="2"/><path d="M54 80Q48 42 72 26Q100 16 128 26Q152 42 146 80Q100 92 54 80Z" fill="#9a6a3d"/><path d="M100 22Q96 40 100 60" stroke="#7a4f2a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M53 66Q100 80 147 66L148 78Q100 92 52 78Z" fill="#2f4735"/><circle cx="128" cy="74" r="4" fill="#e2c15a"/></symbol>
 </defs>
 </svg>
@@ -346,14 +345,14 @@ body.ready .arch .r1,body.ready .arch .r2{animation:bloomin 1.6s cubic-bezier(.2
 .sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px 8px;max-width:600px;margin:0 auto}
 .sw div{text-align:center;font:11px/1.25 "Cinzel",serif;letter-spacing:.06em;color:var(--soft);text-transform:uppercase}
 .sw span{display:block;width:min(58px,100%);aspect-ratio:1;margin:0 auto 8px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px #0000001a}
-.avoid{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 16px;margin:24px auto 0;padding:12px 20px;border-radius:999px;background:var(--card);border:1px dashed #b2453a66;max-width:520px;font-weight:600}
-.avoid i{width:28px;height:28px;border-radius:50%;position:relative;border:1px solid #0002;background:var(--c)}
+.avoid{display:flex;justify-content:center;align-items:center;flex-wrap:nowrap;gap:10px 12px;text-align:center;line-height:1.3;margin:24px auto 0;padding:12px 20px;border-radius:999px;background:var(--card);border:1px dashed #b2453a66;max-width:520px;font-weight:600}
+.avoid i{flex:none;width:28px;height:28px;border-radius:50%;position:relative;border:1px solid #0002;background:var(--c)}
 .avoid i::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:2px;background:#b2453a;rotate:-45deg}
-.west{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;max-width:700px;margin:22px auto 0}
+.west{display:grid;grid-template-columns:1fr;gap:14px;max-width:700px;margin:22px auto 0}
 .west>div{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding:18px 20px;background:var(--card);border:1px solid var(--line);border-radius:20px}
 .west .must{background:var(--deep);border-color:var(--deep);color:#f1ead8}
 .west .must b{color:#f2d878}
-.west svg{width:96px;height:56px}.west .bt svg{width:56px;height:62px}
+.west svg{width:110px;height:62px}
 .west b{display:block;font:600 18px/1.2 "Cinzel",serif;color:var(--green);margin-bottom:4px}
 .west p{margin:0;font-size:17px;line-height:1.45}
 .tag{display:inline-block;margin-bottom:6px;padding:3px 10px;border-radius:999px;background:#e8c654;color:#24382a;font:600 10px "Cinzel",serif;letter-spacing:.18em}
@@ -373,7 +372,6 @@ body.ready .arch .r1,body.ready .arch .r2{animation:bloomin 1.6s cubic-bezier(.2
 <div class="avoid"><span class="es">Evita blanco y beige</span><span class="en">Please avoid white and beige</span><i style="--c:#fff"></i><i style="--c:#e3d3b5"></i></div>
 <div class="west">
 <div class="must"><svg viewBox="0 0 200 110" aria-hidden="true"><use href="#sombrero"/></svg><div><span class="tag"><span class="es">OBLIGATORIO</span><span class="en">REQUIRED</span></span><b><span class="es">Trae tu sombrero vaquero</span><span class="en">Bring your cowboy hat</span></b><p><span class="es">Es parte del código de vestimenta.</span><span class="en">It’s part of the dress code.</span></p></div></div>
-<div class="bt"><svg viewBox="0 0 100 110" aria-hidden="true"><use href="#bota"/></svg><div><b><span class="es">Botas y cinturones</span><span class="en">Boots &amp; belts</span></b><p><span class="es">Los accesorios western son muy bienvenidos.</span><span class="en">Western accessories are very welcome.</span></p></div></div>
 </div>
 <p class="tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3l3 3 3-3 4 3v14h-4v-8h-6v8H5V6z"/><path d="M12 6v6"/></svg><span><b><span class="es">Recomendación:</span><span class="en">Recommendation:</span></b> <span class="es">Trae un abrigo, por la noche hace frío.</span><span class="en">Bring a coat, it gets cold at night.</span></span></p>
 <p class="motto"><span class="es">Vístete cómodo, vístete para celebrar el amor.</span><span class="en">Dress comfortably, dress to celebrate love.</span></p>
