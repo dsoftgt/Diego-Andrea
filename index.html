@@ -221,11 +221,10 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 .vinfo h3{font:32px/1.1 "Italiana",serif;letter-spacing:.03em;margin:0 0 6px;color:var(--green)}
 .vinfo .when{font:600 19px "Cormorant Garamond",serif;color:var(--sun2);margin:0 0 18px;letter-spacing:.04em}
 .vinfo address{font-style:normal;margin-bottom:24px}
-.go{display:flex;flex-wrap:wrap;gap:12px}
-.go .btn{padding:0 24px 0 8px;gap:12px}
-.go .ico{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;flex:none}
-.go .ico svg{width:24px;height:24px;stroke:none;transition:none}
-@media(max-width:420px){.go .btn{flex:1 1 100%}}
+.go{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.go .btn{width:100%;padding:0 12px;white-space:nowrap}
+@media(max-width:480px){.go .btn{font-size:13px;letter-spacing:.1em}}
+@media(max-width:380px){.go{grid-template-columns:1fr}}
 .vpics{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;min-height:340px}
 .vpics .ph{border-radius:16px}.vpics .ph:first-child{grid-row:span 2}
 .note{font-size:14px;color:var(--soft);margin:14px 0 0}
@@ -240,8 +239,8 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 <p class="when" data-i="b1">Sábado 27 de febrero de 2027 · 2:30 p. m.</p>
 <address data-i="b2">Km 86.7, Carretera Interamericana (CA-1)<br>Tecpán Guatemala, Chimaltenango<br>Guatemala</address>
 <div class="go">
-<a class="btn ghost" href="https://waze.com/ul?q=Bonanza%20La%20Ponderosa%20Tecp%C3%A1n%20Guatemala&amp;navigate=yes" target="_blank" rel="noopener"><span class="ico" style="background:#33ccff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.3 15.6c-1-.2-1.6-.9-1.7-1.7.7-.2 1-.9 1-2C5.6 8.9 8.2 6.6 12 6.6s6.6 2.6 6.6 5.8c0 2.8-2.1 4.9-4.8 5.2h-3.4" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><circle cx="8.6" cy="17.6" r="1.5" fill="#fff"/><circle cx="15" cy="17.6" r="1.5" fill="#fff"/><circle cx="10.4" cy="10.6" r=".9" fill="#fff"/><circle cx="14.6" cy="10.6" r=".9" fill="#fff"/><path d="M10 13c1.1 1.1 3 1.1 4.1 0" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg></span>Waze</a>
-<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Bonanza%20La%20Ponderosa%20Tecp%C3%A1n%20Guatemala" target="_blank" rel="noopener"><span class="ico" style="background:#fff;box-shadow:0 0 0 1px #e3e3e3 inset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2a5.8 5.8 0 0 0-5.8 5.8c0 4.4 5.8 11.6 5.8 11.6s5.8-7.2 5.8-11.6A5.8 5.8 0 0 0 12 3.2z" fill="#ea4335"/><path d="M6.2 9c0 1.6.8 3.6 1.9 5.6L12 9z" fill="#fbbc04"/><path d="M8.1 14.6c1.7 3.1 3.9 6 3.9 6s1.8-2.2 3.4-5L12 9z" fill="#34a853"/><circle cx="12" cy="9" r="2.3" fill="#fff"/></svg></span>Google Maps</a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bonanza%20La%20Ponderosa%20Tecp%C3%A1n%20Guatemala" target="_blank" rel="noopener">Google Maps</a>
+<a class="btn sun" href="https://waze.com/ul?q=Bonanza%20La%20Ponderosa%20Tecp%C3%A1n%20Guatemala&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
 </div>
 </div>
 <div class="vpics">
