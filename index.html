@@ -70,25 +70,69 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 </svg>
 
 <style>
-#intro{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:var(--paper2);padding:24px;text-align:center;transition:opacity .8s ease,transform .9s cubic-bezier(.7,0,.3,1)}
+#intro{position:fixed;inset:0;z-index:50;display:none;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#fbf4e6 0,var(--paper2) 70%);padding:24px;text-align:center;transition:opacity .9s ease,transform 1.1s cubic-bezier(.7,0,.3,1)}
 html.js #intro{display:grid}
-#intro.out{opacity:0;transform:translateY(-6%);pointer-events:none}
-#intro .card{position:relative;width:min(440px,100%);padding:46px 28px 40px;background:var(--card);border-radius:22px;box-shadow:0 30px 60px -30px #3a2a2088;outline:2px solid #b8803f;outline-offset:-12px}
-#intro .card::before{content:"";position:absolute;inset:18px;border:1px dashed #b8803f88;border-radius:14px;pointer-events:none}
-#intro svg.hs{width:64px;height:64px}
-#intro .nm{font:clamp(48px,12vw,64px)/1.05 "Great Vibes",cursive;color:var(--wine);margin:10px 0 6px}
-#intro .dt{font:16px "Cinzel",serif;letter-spacing:.22em;color:var(--soft);margin:0 0 26px}
-#intro small{display:block;margin-top:14px;color:var(--soft);font-style:italic}
-#intro .fl{position:absolute;width:96px;right:-26px;bottom:-30px}
+#intro.out{opacity:0;transform:scale(1.08);pointer-events:none}
+#intro .stage{display:grid;justify-items:center;gap:22px;position:relative;z-index:2}
+#intro .top{margin:0;font:15px "Cinzel",serif;letter-spacing:.3em;color:var(--soft)}
+.env{position:relative;width:min(400px,84vw);aspect-ratio:10/7;perspective:1100px;animation:envin 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes envin{from{opacity:0;transform:translateY(40px) rotate(-3deg)}}
+.env .back{position:absolute;inset:0;border-radius:10px;background:linear-gradient(#d9c19a,#cdb288);box-shadow:0 34px 60px -30px #3a2a20aa}
+.env .letter{position:absolute;left:6%;right:6%;top:7%;bottom:6%;z-index:2;background:#fffaf1;border-radius:8px;padding:9% 6% 0;display:grid;align-content:start;justify-items:center;box-shadow:0 0 0 1px #e6d6ba inset;transition:transform 1s cubic-bezier(.3,1.2,.4,1)}
+.env .letter::before{content:"";position:absolute;inset:7px;border:1px solid #c99b5f99;border-radius:5px}
+.env .letter small{font:11px "Cinzel",serif;letter-spacing:.24em;color:#8a5a32}
+.env .letter b{font:400 clamp(34px,9vw,46px)/1.05 "Great Vibes",cursive;color:#6e1f25;margin:4px 0 2px}
+.env .letter span{font:12px "Cinzel",serif;letter-spacing:.24em;color:#6f5a49}
+.env .front{position:absolute;inset:0;z-index:3;width:100%;height:100%;filter:drop-shadow(0 -1px 0 #0000000d)}
+.env .flap{position:absolute;left:0;right:0;top:0;height:60%;z-index:4;transform-origin:50% 0;transition:transform .8s cubic-bezier(.5,0,.3,1),z-index 0s .4s}
+.env .flap svg{width:100%;height:100%;display:block;filter:drop-shadow(0 3px 3px #3a2a2026)}
+.seal{position:absolute;left:50%;top:60%;z-index:6;width:clamp(78px,22vw,96px);aspect-ratio:1;translate:-50% -50%;border:0;padding:0;background:none;cursor:pointer;border-radius:50%;transition:scale .25s}
+.seal svg{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 8px #3a1013aa)}
+.seal::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid #e8c654;animation:ring 1.8s ease-out infinite}
+@keyframes ring{from{opacity:.9;scale:.85}to{opacity:0;scale:1.35}}
+.seal:hover{scale:1.06}
+.envw{position:relative}
+.envw .sf{position:absolute;z-index:7;width:min(120px,30%);overflow:visible;pointer-events:none;filter:drop-shadow(0 6px 8px #3a2a2033)}
+.envw .sf.a{left:-9%;top:-14%}.envw .sf.b{right:-4%;bottom:-16%;width:min(96px,22%)}
+#intro.open .envw .sf{transition:opacity .5s;opacity:0}
+#intro .hint{margin:0;font:italic 500 20px "Cormorant Garamond",serif;color:var(--wine)}
+#intro .hint small{display:block;font-size:15px;color:var(--soft)}
+#intro .skip{background:none;border:0;color:var(--soft);font:13px "Cinzel",serif;letter-spacing:.14em;text-decoration:underline;text-underline-offset:4px;cursor:pointer;min-height:44px;padding:0 12px}
+#intro .cornr{position:absolute;width:clamp(150px,30vw,280px);pointer-events:none;z-index:1}
+#intro .cornr.tl{left:-40px;top:-30px}#intro .cornr.br{right:-40px;bottom:-30px;transform:scaleX(-1) rotate(180deg)}
+#intro .ipetals{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#intro.open .seal{pointer-events:none;animation:crack .55s ease-in forwards}#intro.open .seal::after{display:none}
+@keyframes crack{30%{scale:1.15;rotate:-8deg}100%{scale:.4;rotate:40deg;opacity:0;translate:-50% 10%}}
+#intro.open .flap{transform:rotateX(180deg);z-index:1;transition-delay:.25s,.65s}
+#intro.open .letter{transform:translateY(-56%);transition-delay:.95s}
+#intro.open .hint,#intro.open .skip{opacity:0;transition:opacity .4s}
 </style>
-<div id="intro" role="dialog" aria-modal="true" aria-label="Invitación">
-<div class="card">
-<svg class="hs" aria-hidden="true"><use href="#herradura"/></svg>
-<p class="nm">Diego &amp; Andrea</p>
-<p class="dt">27 · 02 · 2027</p>
-<button class="btn" id="open" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM4 7l8 6 8-6"/></svg><span class="es">Abrir invitación</span><span class="en">Open invitation</span></button>
-<small><span class="es">Con música · sube el volumen</span><span class="en">With music · turn up the volume</span></small>
-<svg class="fl" viewBox="0 0 220 220" aria-hidden="true"><use href="#ramo"/></svg>
+<div id="intro" role="dialog" aria-modal="true" data-es-label="Invitación" data-en-label="Invitation" aria-label="Invitación">
+<div class="ipetals" id="ipetals" aria-hidden="true"></div>
+<svg class="cornr tl" viewBox="0 0 220 220" aria-hidden="true"><use href="#ramo"/></svg>
+<svg class="cornr br" viewBox="0 0 220 220" aria-hidden="true"><use href="#ramo"/></svg>
+<div class="stage">
+<p class="top"><span class="es">ESTÁS INVITADO</span><span class="en">YOU’RE INVITED</span></p>
+<div class="envw">
+<svg class="sf a" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#flor"/></svg>
+<svg class="sf b" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#flor"/></svg>
+<div class="env">
+<div class="back"></div>
+<div class="letter" aria-hidden="true"><small><span class="es">¡NOS CASAMOS!</span><span class="en">SAVE THE DATE</span></small><b>Diego &amp; Andrea</b><span>27 · 02 · 2027</span></div>
+<svg class="front" viewBox="0 0 100 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 2 L50 40 L0 70Z" fill="#ead8b8"/><path d="M100 2 L50 40 L100 70Z" fill="#e4cfab"/><path d="M0 70 L50 34 L100 70Z" fill="#f2e4c9"/><path d="M0 70 L50 34 L100 70" fill="none" stroke="#c9ad83" stroke-width=".3"/></svg>
+<div class="flap"><svg viewBox="0 0 100 42" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H100 L54 40 Q50 42 46 40Z" fill="#f4e8d2"/><path d="M0 0 L46 40 Q50 42 54 40 L100 0" fill="none" stroke="#c9ad83" stroke-width=".35"/></svg></div>
+<button class="seal" id="open" type="button" data-es-label="Abrir la invitación" data-en-label="Open the invitation" aria-label="Abrir la invitación">
+<svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="wax" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#9a3038"/><stop offset=".6" stop-color="#6e1f25"/><stop offset="1" stop-color="#4a1216"/></radialGradient></defs>
+<path d="M50 3C60 4 63 9 71 10S88 15 90 25 96 38 95 48 99 63 92 72 84 87 74 91 62 97 50 97 36 95 28 91 12 84 8 74 2 61 4 50 2 34 8 26 18 11 28 8 41 2 50 3Z" fill="url(#wax)"/>
+<circle cx="50" cy="50" r="33" fill="none" stroke="#3e0d10" stroke-width="2" opacity=".55"/><circle cx="50" cy="50" r="29" fill="none" stroke="#c46a6f" stroke-width=".8" stroke-dasharray="2 3" opacity=".7"/>
+<g transform="translate(50 30) scale(.16)" opacity=".95"><use href="#flor" x="-50" y="-50" width="100" height="100"/></g>
+<text x="50" y="66" text-anchor="middle" font-family="Great Vibes,cursive" font-size="22" fill="#f2d0a0">D&amp;A</text>
+<path d="M28 22Q40 14 52 16" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".25" fill="none"/></svg>
+</button>
+</div>
+</div>
+<p class="hint"><span class="es">Toca el sello para abrir</span><span class="en">Tap the seal to open</span><small><span class="es">con música · sube el volumen</span><span class="en">with music · turn up the volume</span></small></p>
+<button class="skip" id="skip" type="button"><span class="es">Entrar sin música</span><span class="en">Enter without music</span></button>
 </div>
 </div>
 <audio id="song" src="audio/cancion.mp3" preload="auto"></audio>
@@ -168,6 +212,9 @@ body.ready .hero .kick,body.ready .hero h1,body.ready .hero .date,body.ready .he
 body.ready .hero .kick{animation-delay:.15s}body.ready .hero h1{animation-delay:.3s}body.ready .hero .date{animation-delay:.5s}body.ready .hero .place{animation-delay:.6s}body.ready .hero .wel{animation-delay:.7s}body.ready .count{animation-delay:.85s}
 body.ready .hero .hp img{animation:kb 14s ease-out both}body.ready .hero .hp::after{animation:shine 2.4s 1.3s ease-in-out both}
 body.ready .arch .r1,body.ready .arch .r2{animation:bloomin 1.6s cubic-bezier(.2,1.2,.4,1) .2s both}
+.cue{display:grid;justify-items:center;gap:6px;width:max-content;margin:26px auto 0;color:var(--soft);text-decoration:none;font:12px "Cinzel",serif;letter-spacing:.3em;min-height:44px}
+.cue i{width:1px;height:34px;background:linear-gradient(var(--caramel),transparent);animation:cue 1.8s ease-in-out infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
 .petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
 .petals i{position:absolute;top:0;width:var(--s);height:calc(var(--s) * 1.8);border-radius:50%/60% 60% 40% 40%;background:linear-gradient(#f3dc7d,#d9a83a);opacity:.75;animation:fall var(--d) linear var(--w) infinite both}
 @media (prefers-reduced-motion:reduce){.petals{display:none}}
@@ -193,6 +240,7 @@ body.ready .arch .r1,body.ready .arch .r2{animation:bloomin 1.6s cubic-bezier(.2
 <p><span class="es">Faltan para el gran día</span><span class="en">Counting down to the big day</span></p>
 <div class="cd"><div><b id="d">–</b><span class="es">días</span><span class="en">days</span></div><div><b id="h">–</b><span class="es">horas</span><span class="en">hours</span></div><div><b id="m">–</b><span class="es">minutos</span><span class="en">minutes</span></div><div><b id="s">–</b><span class="es">segundos</span><span class="en">seconds</span></div></div>
 </div>
+<a class="cue" href="#historia"><span class="es">Desliza</span><span class="en">Scroll</span><i aria-hidden="true"></i></a>
 </div>
 </div>
 </header>
@@ -458,15 +506,21 @@ let LANG=document.documentElement.lang;
 const body=document.body,intro=$('intro'),song=$('song'),mus=$('mus');
 
 // Portada + música de entrada (30 s)
-const fadeTo=(v,ms)=>{const a=song.volume,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/ms);song.volume=a+(v-a)*k;if(k<1)requestAnimationFrame(f);};requestAnimationFrame(f);};
+const fadeTo=(v,ms)=>{const a=song.volume,t0=performance.now();const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/ms));song.volume=Math.max(0,Math.min(1,a+(v-a)*k));if(k<1)requestAnimationFrame(f);};requestAnimationFrame(f);};
 const setMus=()=>mus.classList.toggle('on',!song.paused);
 song.addEventListener('play',setMus);song.addEventListener('pause',setMus);song.addEventListener('ended',setMus);
-const start=()=>{
- intro.classList.add('out');setTimeout(()=>{intro.style.display='none'},900);
- body.classList.add("ready");mus.classList.add('show');
- song.volume=0;song.currentTime=0;const p=song.play();if(p&&p.catch)p.catch(()=>{});fadeTo(.85,1200);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const enter=music=>{
+ if(intro.classList.contains('open'))return;
+ intro.classList.add('open');mus.classList.add('show');
+ if(music){song.volume=0;song.currentTime=0;const p=song.play();if(p&&p.catch)p.catch(()=>{});fadeTo(.85,1500);}
+ const t=reduce?0:2300;
+ setTimeout(()=>{intro.classList.add('out');body.classList.add('ready');},t);
+ setTimeout(()=>{intro.style.display='none';$('nav').focus?.();},t+1100);
 };
-$('open').addEventListener('click',start);
+$('open').addEventListener('click',()=>enter(true));
+$('skip').addEventListener('click',()=>enter(false));
+$('ipetals').innerHTML=Array.from({length:14},()=>{const s=7+Math.random()*9;return `<i style="position:absolute;top:0;left:${Math.random()*100}%;width:${s.toFixed(1)}px;height:${(s*1.8).toFixed(1)}px;border-radius:50%/60% 60% 40% 40%;background:linear-gradient(#f3dc7d,#d9a83a);opacity:.75;--x:${(Math.random()*120-60).toFixed(0)}px;animation:fall ${(9+Math.random()*9).toFixed(1)}s linear ${(-Math.random()*16).toFixed(1)}s infinite both"></i>`}).join('');
 mus.addEventListener('click',()=>{if(song.paused){if(song.ended||song.currentTime>=song.duration-.2)song.currentTime=0;song.volume=.85;song.play().catch(()=>{});}else song.pause();});
 if(!document.documentElement.classList.contains('js'))body.classList.add("ready");
 
