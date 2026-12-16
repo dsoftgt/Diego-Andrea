@@ -1,46 +1,43 @@
 <!DOCTYPE html>
-<html lang="es" class="tr">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andrea &amp; Diego · Nuestra boda</title>
-<meta property="og:title" content="¡Nos casamos! Diego &amp; Andrea · 27.02.2027">
+<meta name="claude:search" content="Sitio web de invitación de boda estilo country chic con portada para abrir la invitación y música de entrada, cuenta regresiva, historia, galería, ubicación con Google Maps y Waze, programa, código de vestimenta con paleta de colores, regalo y confirmación. Tonos crema, vino, caramelo y oliva con girasoles, herraduras y sombrero vaquero. Bilingüe español e inglés.">
+<meta property="og:title" content="Andrea &amp; Diego · 27.02.2027">
 <meta property="og:image" content="img/nosotros.jpg">
-<meta name="claude:search" content="Sitio web de invitación de boda con cuenta regresiva, historia de la pareja, galería, ubicación con botones de Waze y Google Maps, programa del día, obsequios, detalles para invitados y confirmación de asistencia. Estilo romántico en crema, verde salvia y girasoles amarillos con letra caligráfica. Parecido a una invitación digital o wedding website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Italiana&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;600&family=Rye&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet">
 <script>
-// Idioma: inglés por defecto; español si el dispositivo está en español (o si la persona lo eligió)
+// Idioma: inglés por defecto; español si el dispositivo está en español o si la persona lo eligió
 (function(){var l;try{l=localStorage.getItem('lang')}catch(e){}
-if(!l){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^es\b/i.test(n)?'es':'en'}
-window.LANG=l;document.documentElement.lang=l;if(l==='es')document.documentElement.classList.remove('tr');
-setTimeout(function(){document.documentElement.classList.remove('tr')},1500)})();
+if(l!=='es'&&l!=='en'){var n=(navigator.languages&&navigator.languages[0])||navigator.language||'en';l=/^es\b/i.test(n)?'es':'en'}
+var d=document.documentElement;d.lang=l;d.classList.add('js');if(l==='en')document.title='Andrea & Diego · Our wedding';})();
 </script>
 <style>
-html.tr body{opacity:0}body{transition:opacity .25s}
-:root{color-scheme:light dark;--bg:light-dark(#faf6ec,#18211b);--bg2:light-dark(#f1ead8,#202c24);--ink:light-dark(#2b3a2f,#efe8d6);--soft:light-dark(#5d6d60,#b9c2b2);--green:light-dark(#3e5a44,#9fbf9f);--deep:#2f4735;--sun:#e8c654;--sun2:light-dark(#c9a22c,#e8c654);--line:light-dark(#d9cfb6,#3a4a3e);--card:light-dark(#fffdf7,#1d2820)}
+:root{color-scheme:light dark;--paper:light-dark(#f7f0e4,#1e1713);--paper2:light-dark(#efe3cf,#281e18);--card:light-dark(#fffaf1,#2b211b);--ink:light-dark(#3a2a20,#f1e6d4);--soft:light-dark(#6f5a49,#c9b8a2);--wine:light-dark(#6e1f25,#e8a7a5);--wineb:#6e1f25;--leather:#7a4a2a;--caramel:#b8773a;--olive:#5e6434;--moss:#3f4a2a;--gold:light-dark(#b08a2a,#e2c15a);--sun:#e8c654;--line:light-dark(#dccbb0,#4a3a2e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html[lang=en] .es,html[lang=es] .en{display:none!important}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:500 19px/1.7 "Cormorant Garamond",Georgia,serif;overflow-x:clip}
-h2{font:400 clamp(32px,5.5vw,48px)/1.1 "Italiana",Georgia,serif;letter-spacing:.05em;color:var(--green);margin:0 0 .3em;text-align:center}
-.script{font-family:"Great Vibes",cursive;font-weight:400}
+body{margin:0;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .2 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");color:var(--ink);font:500 19px/1.65 "Cormorant Garamond",Georgia,serif;overflow-x:clip}
+h2{font:400 clamp(28px,5vw,42px)/1.15 "Cinzel",Georgia,serif;letter-spacing:.06em;color:var(--wine);margin:0 0 .35em;text-align:center}
 .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-section{padding:clamp(64px,10vw,110px) 0}
-.lead{text-align:center;color:var(--soft);max-width:620px;margin:0 auto 40px;font-style:italic}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 30px;border-radius:999px;background:var(--deep);color:#faf6ec;border:1px solid var(--deep);text-decoration:none;font:600 14px/1 "Cormorant Garamond",serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;box-shadow:0 1px 0 #ffffff26 inset,0 8px 20px -12px #2f4735;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease}
-.btn svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s ease}
-.btn:hover{background:#243a2a;transform:translateY(-2px);box-shadow:0 1px 0 #ffffff26 inset,0 16px 28px -14px #2f4735}.btn:hover svg.ar{transform:translateX(4px)}.btn:active{transform:translateY(0)}
-.btn svg{color:var(--sun)}
-.btn.sun{background:linear-gradient(180deg,#f2d878,#e2bd45);border-color:#d9b23a;color:#24382a;box-shadow:0 1px 0 #fff8 inset,0 8px 20px -12px #b8901f}.btn.sun svg{color:#2f4735}.btn.sun:hover{background:linear-gradient(180deg,#f5dd85,#e6c24c);box-shadow:0 1px 0 #fff8 inset,0 16px 28px -14px #b8901f}
-.btn.sage{background:#5f7d5f;border-color:#5f7d5f;color:#faf6ec;box-shadow:0 1px 0 #ffffff26 inset,0 8px 20px -12px #3e5a44}.btn.sage svg{color:#f2d878}.btn.sage:hover{background:#557256}
-.btn.ghost{background:var(--card);color:var(--ink);border-color:var(--line);box-shadow:0 6px 18px -14px #2f4735}.btn.ghost:hover{border-color:var(--sun2);background:var(--card)}.btn.ghost svg{color:var(--sun2)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.ph{position:relative;background:var(--bg2) center/cover no-repeat;overflow:hidden;display:grid;place-items:center;color:var(--soft);font:italic 15px "Cormorant Garamond",serif;text-align:center}
-.ph svg.f{width:56px;height:56px;opacity:.75}.ph.has span,.ph.has svg.f{display:none}
-.bl{opacity:0;scale:.25;rotate:-140deg;transition:opacity .9s ease,scale 1.3s cubic-bezier(.2,1.4,.4,1),rotate 1.3s cubic-bezier(.2,.9,.3,1);cursor:pointer}
-.bl.in{opacity:1;scale:1;rotate:0deg}.bl.in:hover{scale:1.14;rotate:30deg;transition-duration:.6s}
-.ph svg.f{animation:breathe 4s ease-in-out infinite}@keyframes breathe{50%{scale:1.12;rotate:20deg}}
+section{padding:clamp(56px,8vw,90px) 0}
+.lead{text-align:center;color:var(--soft);max-width:600px;margin:0 auto 34px;font-style:italic}
+.rib{display:table;margin:0 auto 14px;background:var(--wineb);color:#f7efe2;font:15px/1 "Rye",Georgia,serif;letter-spacing:.14em;padding:10px 36px;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 50%,100% 100%,0 100%,14px 50%)}
+.rope{height:10px;max-width:280px;margin:0 auto 26px;border-radius:6px;background:repeating-linear-gradient(115deg,#9a6a3a 0 5px,#c99b5f 5px 9px,#7a4f2a 9px 11px);box-shadow:inset 0 -2px 0 #0002}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 30px;border-radius:999px;background:var(--wineb);color:#f7efe2;border:1px solid var(--wineb);text-decoration:none;font:600 13px/1 "Cinzel",serif;letter-spacing:.16em;cursor:pointer;box-shadow:0 1px 0 #ffffff26 inset,0 8px 20px -12px #6e1f25;transition:transform .25s,box-shadow .25s,background .25s}
+.btn svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--sun);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.btn:hover{background:#5a171c;transform:translateY(-2px);box-shadow:0 1px 0 #ffffff26 inset,0 16px 28px -14px #6e1f25}.btn:hover svg.ar{transform:translateX(4px)}
+.btn.car{background:linear-gradient(180deg,#c98a4a,#a8682f);border-color:#9a5f2c;box-shadow:0 1px 0 #fff4 inset,0 8px 20px -12px #7a4a2a}.btn.car:hover{background:linear-gradient(180deg,#d1935a,#b07035)}.btn.car svg{stroke:#fff3d6}
+.btn.oli{background:var(--olive);border-color:var(--olive);box-shadow:0 1px 0 #fff3 inset,0 8px 20px -12px #3f4a2a}.btn.oli:hover{background:#525829}
+.btn.sun{background:linear-gradient(180deg,#f2d878,#e2bd45);border-color:#d9b23a;color:#3a2a20;box-shadow:0 1px 0 #fff8 inset,0 8px 20px -12px #b8901f}.btn.sun:hover{background:linear-gradient(180deg,#f5dd85,#e6c24c)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.bl{opacity:0;scale:.25;rotate:-140deg;transition:opacity .9s ease,scale 1.3s cubic-bezier(.2,1.4,.4,1),rotate 1.3s cubic-bezier(.2,.9,.3,1)}
+.bl.in{opacity:1;scale:1;rotate:0deg}.bl.in:hover{scale:1.12;rotate:25deg;transition-duration:.6s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.bl{opacity:1;scale:1;rotate:0deg}}
 </style>
 </head>
@@ -48,97 +45,133 @@ section{padding:clamp(64px,10vw,110px) 0}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs>
 <symbol id="flor" viewBox="-50 -50 100 100">
-<g fill="#ecd06a" stroke="#c9a22c" stroke-width=".8">
+<g fill="#ecc94b" stroke="#c9962c" stroke-width=".8">
 <ellipse rx="9" ry="27" cy="-24"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(30)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(60)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(90)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(120)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(150)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(180)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(210)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(240)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(270)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(300)"/><ellipse rx="9" ry="27" cy="-24" transform="rotate(330)"/>
 <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
 </g>
-<g><circle r="15" fill="#4a5f3f"/><circle r="10" fill="#2f4735"/><circle r="4" fill="#6b8a5a"/>
-<circle r="7" fill="none" stroke="#8fae6e" stroke-width="1" stroke-dasharray="1.5 2.5"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/></circle>
+<g><circle r="15" fill="#6b4425"/><circle r="10" fill="#3b2616"/>
+<circle r="7" fill="none" stroke="#a8743f" stroke-width="1" stroke-dasharray="1.5 2.5"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/></circle>
 <animateTransform attributeName="transform" type="scale" values="1;1.1;1" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.6s" repeatCount="indefinite"/></g>
 </symbol>
-<symbol id="hoja" viewBox="0 0 120 40"><path d="M2 20 Q60 -12 118 20 Q60 52 2 20Z" fill="#5f7d5f"/><path d="M4 20 H114" stroke="#3e5a44" stroke-width="1.5"/></symbol>
+<symbol id="hoja" viewBox="0 0 120 40"><path d="M2 20 Q60 -12 118 20 Q60 52 2 20Z" fill="#6b7140"/><path d="M4 20 H114" stroke="#4f5530" stroke-width="1.5"/></symbol>
 <symbol id="ramo" viewBox="0 0 220 220">
-<g transform="rotate(-35 130 142)"><g><use href="#hoja" x="60" y="120" width="140" height="44"/><animateTransform attributeName="transform" type="rotate" values="-4 60 142;4 60 142;-4 60 142" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="4.6s" repeatCount="indefinite"/></g></g>
-<g transform="rotate(40 85 80)"><g><use href="#hoja" x="20" y="60" width="130" height="40"/><animateTransform attributeName="transform" type="rotate" values="-5 20 80;5 20 80;-5 20 80" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="5.8s" repeatCount="indefinite"/></g></g>
+<g transform="rotate(-35 130 142)"><g><use href="#hoja" x="60" y="120" width="140" height="44"/><animateTransform attributeName="transform" type="rotate" values="-4 60 142;4 60 142;-4 60 142" dur="4.6s" repeatCount="indefinite"/></g></g>
+<g transform="rotate(40 85 80)"><g><use href="#hoja" x="20" y="60" width="130" height="40"/><animateTransform attributeName="transform" type="rotate" values="-5 20 80;5 20 80;-5 20 80" dur="5.8s" repeatCount="indefinite"/></g></g>
 <use href="#hoja" x="90" y="40" width="110" height="34" transform="rotate(-70 145 57)"/>
-<path d="M30 200 Q90 120 170 30" stroke="#3e5a44" stroke-width="2" fill="none"/>
-<path d="M60 205 Q110 150 200 120" stroke="#3e5a44" stroke-width="1.6" fill="none"/>
-<g><use href="#flor" x="20" y="20" width="110" height="110"/><animateTransform attributeName="transform" type="rotate" values="-6 75 75;6 75 75;-6 75 75" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="5.2s" repeatCount="indefinite"/></g>
-<g><use href="#flor" x="105" y="85" width="80" height="80"/><animateTransform attributeName="transform" type="rotate" values="-9 145 125;9 145 125;-9 145 125" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="4.1s" repeatCount="indefinite"/></g>
-<g><use href="#flor" x="0" y="120" width="62" height="62"/><animateTransform attributeName="transform" type="rotate" values="-12 31 151;12 31 151;-12 31 151" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.4s" repeatCount="indefinite"/></g>
+<path d="M30 200 Q90 120 170 30" stroke="#4f5530" stroke-width="2" fill="none"/>
+<path d="M60 205 Q110 150 200 120" stroke="#4f5530" stroke-width="1.6" fill="none"/>
+<g><use href="#flor" x="20" y="20" width="110" height="110"/><animateTransform attributeName="transform" type="rotate" values="-6 75 75;6 75 75;-6 75 75" dur="5.2s" repeatCount="indefinite"/></g>
+<g><use href="#flor" x="105" y="85" width="80" height="80"/><animateTransform attributeName="transform" type="rotate" values="-9 145 125;9 145 125;-9 145 125" dur="4.1s" repeatCount="indefinite"/></g>
+<g><use href="#flor" x="0" y="120" width="62" height="62"/><animateTransform attributeName="transform" type="rotate" values="-12 31 151;12 31 151;-12 31 151" dur="3.4s" repeatCount="indefinite"/></g>
 </symbol>
+<symbol id="herradura" viewBox="0 0 100 100"><path d="M27 14C10 38 12 76 50 88 88 76 90 38 73 14" fill="none" stroke="#8a5a32" stroke-width="14" stroke-linecap="round"/><path d="M27 14C10 38 12 76 50 88 88 76 90 38 73 14" fill="none" stroke="#b8803f" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 9"/><path d="M18 14h18M64 14h18" stroke="#6a4222" stroke-width="5" stroke-linecap="round"/></symbol>
+<symbol id="sombrero" viewBox="0 0 200 110"><path d="M8 66Q50 92 100 76Q150 92 192 66Q186 100 100 102Q14 100 8 66Z" fill="#8a5a32"/><path d="M8 66Q50 92 100 76Q150 92 192 66" fill="none" stroke="#5e3a1e" stroke-width="2"/><path d="M54 80Q48 42 72 26Q100 16 128 26Q152 42 146 80Q100 92 54 80Z" fill="#9a6a3d"/><path d="M100 22Q96 40 100 60" stroke="#7a4f2a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M53 66Q100 80 147 66L148 78Q100 92 52 78Z" fill="#6e1f25"/><circle cx="128" cy="74" r="4" fill="#e2c15a"/></symbol>
 </defs>
 </svg>
 
 <style>
-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
-nav.sc{border-color:var(--line);box-shadow:0 8px 24px -20px #2f473566}
-nav .in{display:flex;align-items:center;gap:20px;height:68px;padding:0 20px;max-width:1240px;margin:0 auto}
-nav .logo{font:36px/1 "Great Vibes",cursive;color:var(--green);text-decoration:none;margin-right:auto;padding-top:4px}
-.links{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
-.links a{position:relative;color:var(--ink);text-decoration:none;font:14px "Italiana",serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 0;transition:color .25s}
-.links a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--sun2);transform:scaleX(0);transform-origin:center;transition:transform .3s ease}
-.links a:not(.btn):hover,.links a.on{color:var(--green)}.links a:not(.btn):hover::after,.links a.on::after{transform:scaleX(1)}
-.links .btn{min-height:42px;padding:0 20px;font-size:12px;margin-left:6px}
-.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card);order:2;flex:none}
-.lang button{min-width:40px;height:34px;border:0;border-radius:999px;background:transparent;color:var(--soft);font:600 12px/1 "Cormorant Garamond",serif;letter-spacing:.14em;cursor:pointer;transition:background .25s,color .25s}
-.lang button[aria-pressed=true]{background:var(--sun);color:var(--deep)}
-.links{order:1}.burger{order:3}
-.burger{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:50%;background:var(--card);cursor:pointer;position:relative;flex:none}
-.burger span{position:absolute;left:14px;right:14px;height:1.5px;background:var(--ink);border-radius:2px;transition:transform .3s ease,top .3s ease}
-.burger span:first-child{top:18px}.burger span:last-child{top:26px}
-nav.open .burger span:first-child{top:22px;transform:rotate(45deg)}nav.open .burger span:last-child{top:22px;transform:rotate(-45deg)}
-@media(max-width:1020px){
-.burger{display:block}
-.links{position:fixed;left:0;right:0;top:68px;height:calc(100dvh - 68px);flex-direction:column;justify-content:center;gap:6px;background:var(--bg);padding:24px;opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .3s ease,transform .3s ease,visibility .3s}
-nav.open .links{opacity:1;visibility:visible;transform:none}
-.links a{font-size:22px;padding:12px 0}
-.links .btn{margin:18px 0 0;min-height:52px;padding:0 30px;font-size:14px}
-}
+#intro{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:var(--paper2);padding:24px;text-align:center;transition:opacity .8s ease,transform .9s cubic-bezier(.7,0,.3,1)}
+html.js #intro{display:grid}
+#intro.out{opacity:0;transform:translateY(-6%);pointer-events:none}
+#intro .card{position:relative;width:min(440px,100%);padding:46px 28px 40px;background:var(--card);border-radius:22px;box-shadow:0 30px 60px -30px #3a2a2088;outline:2px solid #b8803f;outline-offset:-12px}
+#intro .card::before{content:"";position:absolute;inset:18px;border:1px dashed #b8803f88;border-radius:14px;pointer-events:none}
+#intro svg.hs{width:64px;height:64px}
+#intro .nm{font:clamp(48px,12vw,64px)/1.05 "Great Vibes",cursive;color:var(--wine);margin:10px 0 6px}
+#intro .dt{font:16px "Cinzel",serif;letter-spacing:.22em;color:var(--soft);margin:0 0 26px}
+#intro small{display:block;margin-top:14px;color:var(--soft);font-style:italic}
+#intro .fl{position:absolute;width:96px;right:-26px;bottom:-30px}
 </style>
-<nav id="nav"><div class="in">
-<a class="logo" href="#inicio" aria-label="Inicio" data-en-label="Home">D &amp; A</a>
-<div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-l="en">EN</button><button type="button" data-l="es">ES</button></div>
-<button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
-<div class="links" id="menu">
-<a href="#historia" data-i="n1">Historia</a><a href="#pedida" data-i="n2">Fotos</a><a href="#boda" data-i="n3">La boda</a><a href="#programa" data-i="n4">Programa</a><a href="#obsequios" data-i="n5">Obsequios</a><a href="#detalles" data-i="n6">Detalles</a>
-<a class="btn sun" href="#confirmar" data-i="n7">Confirmar</a>
+<div id="intro" role="dialog" aria-modal="true" aria-label="Invitación">
+<div class="card">
+<svg class="hs" aria-hidden="true"><use href="#herradura"/></svg>
+<p class="nm">Diego &amp; Andrea</p>
+<p class="dt">27 · 02 · 2027</p>
+<button class="btn" id="open" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM4 7l8 6 8-6"/></svg><span class="es">Abrir invitación</span><span class="en">Open invitation</span></button>
+<small><span class="es">Con música · sube el volumen</span><span class="en">With music · turn up the volume</span></small>
+<svg class="fl" viewBox="0 0 220 220" aria-hidden="true"><use href="#ramo"/></svg>
 </div>
-</div></nav>
+</div>
+<audio id="song" src="audio/cancion.mp3" preload="auto"></audio>
 
 <style>
-#inicio{position:relative;padding:28px 0 70px;background:linear-gradient(90deg,transparent 0 49.6%,color-mix(in srgb,var(--line) 35%,transparent) 50%,transparent 50.4%) 0 0/90px 100%,var(--bg2)}
-.arch{position:relative;z-index:1;max-width:980px;margin:0 auto;background:var(--bg);border:1px solid var(--line);border-radius:min(48vw,480px) min(48vw,480px) 0 0/260px 260px 0 0;padding:clamp(56px,9vw,90px) clamp(18px,5vw,64px) 48px;box-shadow:0 0 0 10px var(--bg),0 0 0 11px var(--line)}
-.arch .r1,.arch .r2{position:absolute;width:clamp(120px,22vw,220px);pointer-events:none}
-.arch .r1{left:-30px;top:-10px}.arch .r2{right:-30px;bottom:120px;transform:scaleX(-1) rotate(20deg)}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:saturate(1.3) blur(12px);-webkit-backdrop-filter:saturate(1.3) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+nav.sc{border-color:var(--line);box-shadow:0 8px 24px -20px #3a2a2066}
+nav .in{display:flex;align-items:center;gap:16px;height:68px;padding:0 20px;max-width:1240px;margin:0 auto}
+nav .logo{font:36px/1 "Great Vibes",cursive;color:var(--wine);text-decoration:none;margin-right:auto;padding-top:4px}
+.links{display:flex;align-items:center;gap:clamp(12px,1.8vw,26px);order:1}
+.links a{position:relative;color:var(--ink);text-decoration:none;font:13px "Cinzel",serif;letter-spacing:.12em;padding:8px 0;transition:color .25s}
+.links a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--caramel);transform:scaleX(0);transition:transform .3s}
+.links a:not(.btn):hover,.links a.on{color:var(--wine)}.links a:not(.btn):hover::after,.links a.on::after{transform:scaleX(1)}
+.links .btn{min-height:42px;padding:0 20px;font-size:12px;margin-left:4px;color:#f7efe2}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card);order:2;flex:none}
+.lang button{min-width:40px;height:34px;border:0;border-radius:999px;background:transparent;color:var(--soft);font:600 12px/1 "Cinzel",serif;letter-spacing:.1em;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--caramel);color:#fff8ec}
+.burger{display:none;order:3;width:46px;height:46px;border:1px solid var(--line);border-radius:50%;background:var(--card);cursor:pointer;position:relative;flex:none}
+.burger span{position:absolute;left:14px;right:14px;height:1.5px;background:var(--ink);transition:transform .3s,top .3s}
+.burger span:first-child{top:18px}.burger span:last-child{top:26px}
+nav.open .burger span:first-child{top:22px;transform:rotate(45deg)}nav.open .burger span:last-child{top:22px;transform:rotate(-45deg)}
+@media(max-width:1040px){.burger{display:block}
+.links{position:fixed;left:0;right:0;top:68px;height:calc(100dvh - 68px);flex-direction:column;justify-content:center;gap:4px;background:var(--paper);padding:24px;opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .3s,transform .3s,visibility .3s}
+nav.open .links{opacity:1;visibility:visible;transform:none}.links a{font-size:20px;padding:12px 0}.links .btn{margin:16px 0 0;min-height:52px;font-size:13px}}
+#mus{position:fixed;right:16px;bottom:16px;z-index:30;width:52px;height:52px;border-radius:50%;border:1px solid #9a5f2c;background:linear-gradient(180deg,#c98a4a,#a8682f);color:#fff8ec;display:none;place-items:center;cursor:pointer;box-shadow:0 10px 24px -10px #3a2a20aa}
+#mus.show{display:grid}
+#mus .eq{display:flex;gap:3px;align-items:flex-end;height:18px}
+#mus .eq i{width:3px;background:currentColor;border-radius:2px;height:5px}
+#mus.on .eq i{animation:eq .9s ease-in-out infinite alternate}#mus.on .eq i:nth-child(2){animation-delay:.3s}#mus.on .eq i:nth-child(3){animation-delay:.6s}
+@keyframes eq{to{height:18px}}
+</style>
+<nav id="nav"><div class="in">
+<a class="logo" href="#inicio">D &amp; A</a>
+<div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-l="en">EN</button><button type="button" data-l="es">ES</button></div>
+<button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" data-es-label="Abrir menú" data-en-label="Open menu"><span></span><span></span></button>
+<div class="links" id="menu">
+<a href="#historia"><span class="es">Historia</span><span class="en">Our story</span></a>
+<a href="#pedida"><span class="es">Fotos</span><span class="en">Photos</span></a>
+<a href="#boda"><span class="es">La boda</span><span class="en">Wedding</span></a>
+<a href="#programa"><span class="es">Programa</span><span class="en">Schedule</span></a>
+<a href="#vestimenta"><span class="es">Vestimenta</span><span class="en">Dress code</span></a>
+<a href="#regalo"><span class="es">Regalo</span><span class="en">Gifts</span></a>
+<a class="btn" href="#confirmar"><span class="es">Confirmar</span><span class="en">RSVP</span></a>
+</div>
+</div></nav>
+<button id="mus" type="button" data-es-label="Pausar o reproducir la música" data-en-label="Pause or play the music"><span class="eq"><i></i><i></i><i></i></span></button>
+
+<style>
+#inicio{position:relative;padding:28px 0 60px;background:linear-gradient(90deg,transparent 0 49.6%,color-mix(in srgb,var(--line) 40%,transparent) 50%,transparent 50.4%) 0 0/90px 100%,var(--paper2)}
+.arch{position:relative;z-index:1;max-width:980px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:min(48vw,480px) min(48vw,480px) 0 0/260px 260px 0 0;padding:clamp(56px,9vw,86px) clamp(18px,5vw,64px) 42px;box-shadow:0 0 0 10px var(--paper),0 0 0 12px #b8803f66}
+.arch .r1,.arch .r2{position:absolute;width:clamp(120px,22vw,210px);pointer-events:none}
+.arch .r1{left:-30px;top:-10px}.arch .r2{right:-30px;bottom:110px;transform:scaleX(-1) rotate(20deg)}
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,50px);align-items:center}
 .hero .kick{font:italic 500 22px "Cormorant Garamond",serif;color:var(--soft);margin:0}
-.hero h1{margin:.1em 0 .15em;font:clamp(54px,9vw,96px)/.98 "Great Vibes",cursive;color:var(--green);font-weight:400}
-.hero h1 .amp{color:var(--sun2);display:block;font-size:.7em;line-height:1.1;padding-left:.6em}
-.hero .date{font:clamp(22px,3vw,28px) "Italiana",serif;letter-spacing:.16em;color:var(--ink);margin:10px 0 4px}
-.hero .place{color:var(--soft);margin:0}
-.hero .hp{position:relative;overflow:hidden;margin:0;aspect-ratio:4/5;border-radius:999px 999px 18px 18px;border:6px solid var(--card);box-shadow:0 0 0 1px var(--line),0 24px 50px -24px #2f473566}
-.hero .hp img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 30%;animation:kb 14s ease-out both}
-.hero .hp::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,#fff6 48%,transparent 62%);transform:translateX(-120%);animation:shine 2.4s 1.4s ease-in-out both;pointer-events:none}
+.hero h1{margin:.1em 0 .15em;font:clamp(54px,9vw,94px)/.98 "Great Vibes",cursive;color:var(--wine);font-weight:400}
+.hero h1 .amp{color:var(--caramel);display:block;font-size:.7em;line-height:1.1;padding-left:.6em}
+.hero .date{font:clamp(19px,2.6vw,24px) "Cinzel",serif;letter-spacing:.18em;margin:10px 0 4px}
+.hero .place{color:var(--soft);margin:0 0 10px}
+.hero .wel{margin:0;font-style:italic;color:var(--leather)}
+.hero .hp{position:relative;overflow:hidden;margin:0;aspect-ratio:4/5;border-radius:999px 999px 18px 18px;border:6px solid var(--card);box-shadow:0 0 0 2px #b8803f88,0 24px 50px -24px #3a2a20aa}
+.hero .hp img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero .hp::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,#fff6 48%,transparent 62%);transform:translateX(-120%);pointer-events:none}
+.count{margin-top:40px;text-align:center}
+.count p{margin:0 0 12px;font:italic 500 20px "Cormorant Garamond",serif;color:var(--soft)}
+.cd{display:flex;justify-content:center;gap:clamp(8px,3vw,22px);flex-wrap:wrap}
+.cd div{min-width:clamp(70px,18vw,112px);padding:12px 8px 8px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.cd b{display:block;font:600 clamp(34px,7vw,54px)/1 "Cormorant Garamond",serif;color:var(--wine);font-variant-numeric:lining-nums tabular-nums}
+.cd span{font-size:14px;color:var(--soft)}
+.cd div:first-child{background:var(--wineb);border-color:var(--wineb)}.cd div:first-child b{color:#f2d878}.cd div:first-child span{color:#f1dcd2}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 @keyframes kb{from{transform:scale(1.15)}to{transform:scale(1)}}
 @keyframes shine{to{transform:translateX(120%)}}
-@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-@keyframes sway{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes bloomin{from{opacity:0;scale:.4}}
 @keyframes fall{0%{transform:translate3d(0,-40px,0) rotate(0)}50%{transform:translate3d(var(--x),50vh,0) rotate(220deg)}100%{transform:translate3d(calc(var(--x) * -.6),105vh,0) rotate(420deg)}}
-.hero .kick,.hero h1,.hero .date,.hero .place,.hero .hp,.count{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}
-.hero .kick{animation-delay:.15s}.hero h1{animation-delay:.3s}.hero .date{animation-delay:.5s}.hero .place{animation-delay:.62s}.hero .hp{animation-delay:.1s}.count{animation-delay:.8s}
-.arch .r1,.arch .r2{animation:bloomin 1.6s cubic-bezier(.2,1.2,.4,1) .2s both}@keyframes bloomin{from{opacity:0;scale:.4}}
+html.js body:not(.ready) .hero>*>*,html.js body:not(.ready) .hero .hp,html.js body:not(.ready) .count{opacity:0}
+body.ready .hero .kick,body.ready .hero h1,body.ready .hero .date,body.ready .hero .place,body.ready .hero .wel,body.ready .hero .hp,body.ready .count{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}
+body.ready .hero .kick{animation-delay:.15s}body.ready .hero h1{animation-delay:.3s}body.ready .hero .date{animation-delay:.5s}body.ready .hero .place{animation-delay:.6s}body.ready .hero .wel{animation-delay:.7s}body.ready .count{animation-delay:.85s}
+body.ready .hero .hp img{animation:kb 14s ease-out both}body.ready .hero .hp::after{animation:shine 2.4s 1.3s ease-in-out both}
+body.ready .arch .r1,body.ready .arch .r2{animation:bloomin 1.6s cubic-bezier(.2,1.2,.4,1) .2s both}
 .petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
-.petals i{position:absolute;top:0;width:var(--s);height:calc(var(--s) * 1.8);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:linear-gradient(#f3dc7d,#d9b23a);opacity:.75;animation:fall var(--d) linear var(--w) infinite both}
+.petals i{position:absolute;top:0;width:var(--s);height:calc(var(--s) * 1.8);border-radius:50%/60% 60% 40% 40%;background:linear-gradient(#f3dc7d,#d9a83a);opacity:.75;animation:fall var(--d) linear var(--w) infinite both}
 @media (prefers-reduced-motion:reduce){.petals{display:none}}
-.count{margin-top:46px;text-align:center}
-.count p{margin:0 0 14px;font:italic 500 21px "Cormorant Garamond",serif;color:var(--soft)}
-.cd{display:flex;justify-content:center;gap:clamp(8px,3vw,26px);flex-wrap:wrap}
-.cd div{min-width:clamp(72px,18vw,118px);padding:14px 8px 10px;background:var(--card);border:1px solid var(--line);border-radius:14px}
-.cd b{display:block;font:600 clamp(36px,7vw,58px)/1 "Cormorant Garamond",serif;color:var(--green);font-variant-numeric:lining-nums tabular-nums}
-.cd span{font-size:14px;color:var(--soft)}
-.cd div:first-child{background:var(--deep);border-color:var(--deep)}.cd div:first-child b{color:var(--sun)}.cd div:first-child span{color:#dfe7d6}
-@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.hero .hp{max-width:330px;width:100%;margin:0 auto;grid-row:1}.hero h1 .amp{padding:0}.arch{border-radius:200px 200px 0 0/150px 150px 0 0}.arch .r2{bottom:auto;top:-10px;right:-30px}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.hero .hp{max-width:320px;width:100%;margin:0 auto;grid-row:1}.hero h1 .amp{padding:0}.arch{border-radius:200px 200px 0 0/150px 150px 0 0}.arch .r2{bottom:auto;top:-10px;right:-30px}}
 </style>
 <header id="inicio">
 <div class="petals" id="petals" aria-hidden="true"></div>
@@ -148,334 +181,350 @@ nav.open .links{opacity:1;visibility:visible;transform:none}
 <svg class="r2" viewBox="0 0 220 220" aria-hidden="true"><use href="#ramo"/></svg>
 <div class="hero">
 <div>
-<p class="kick" data-i="h1">¡Nos casamos!</p>
+<p class="kick"><span class="es">¡Nos casamos!</span><span class="en">We’re getting married!</span></p>
 <h1>Diego López <span class="amp">&amp;</span> Andrea Maldonado</h1>
-<p class="date" data-i="h2">27 · FEBRERO · 2027</p>
+<p class="date"><span class="es">27 · FEBRERO · 2027</span><span class="en">FEBRUARY · 27 · 2027</span></p>
 <p class="place">Bonanza La Ponderosa · Tecpán Guatemala</p>
+<p class="wel"><span class="es">Qué alegría que seas parte de este día.</span><span class="en">We’re so glad you’re part of this day.</span></p>
 </div>
 <figure class="hp"><img src="img/nosotros.jpg" alt="Diego y Andrea" data-en-alt="Diego and Andrea" fetchpriority="high"></figure>
 </div>
 <div class="count">
-<p data-i="h3">Faltan para el gran día</p>
-<div class="cd" id="cd"><div><b id="d">–</b><span data-i="c1">días</span></div><div><b id="h">–</b><span data-i="c2">horas</span></div><div><b id="m">–</b><span data-i="c3">minutos</span></div><div><b id="s">–</b><span data-i="c4">segundos</span></div></div>
+<p><span class="es">Faltan para el gran día</span><span class="en">Counting down to the big day</span></p>
+<div class="cd"><div><b id="d">–</b><span class="es">días</span><span class="en">days</span></div><div><b id="h">–</b><span class="es">horas</span><span class="en">hours</span></div><div><b id="m">–</b><span class="es">minutos</span><span class="en">minutes</span></div><div><b id="s">–</b><span class="es">segundos</span><span class="en">seconds</span></div></div>
 </div>
 </div>
 </div>
 </header>
 
 <style>
-#historia .wel{text-align:center;max-width:720px;margin:0 auto 54px}
-#historia .wel p{font-size:19px}
-.story{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(28px,5vw,56px);position:relative}
-.story p{margin:0 0 1.1em}
-.story p:first-of-type::first-letter{float:left;font:86px/.8 "Great Vibes",cursive;color:var(--sun2);padding:10px 10px 0 0}
-.story .pause{text-align:center;font:italic 600 26px "Cormorant Garamond",serif;color:var(--green);margin:1.4em 0}
-.story .end{font-style:italic;color:var(--green);font-size:19px;margin:0}
-.story .sig{display:block;text-align:right;font:40px/1 "Great Vibes",cursive;color:var(--green);margin-top:16px}
-.story .fl{position:absolute;width:70px;top:-30px;right:28px}
+.story{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(26px,5vw,48px);position:relative}
+.story p{margin:0 0 1em}
+.story>p:first-of-type::first-letter{float:left;font:80px/.8 "Great Vibes",cursive;color:var(--caramel);padding:10px 10px 0 0}
+.story .fl{position:absolute;width:64px;top:-28px;right:26px}
+.story details summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;color:var(--wine);font:600 13px "Cinzel",serif;letter-spacing:.14em;padding:8px 0;min-height:44px}
+.story details summary::-webkit-details-marker{display:none}
+.story details summary::after{content:"";width:8px;height:8px;border-right:1.5px solid;border-bottom:1.5px solid;rotate:45deg;translate:0 -3px;transition:rotate .3s}
+.story details[open] summary{display:none}
+.story .pause{text-align:center;font:italic 600 24px "Cormorant Garamond",serif;color:var(--wine)}
+.story .sig{display:block;text-align:right;font:38px/1 "Great Vibes",cursive;color:var(--wine);margin-top:10px}
 </style>
 <section id="historia">
 <div class="wrap">
-<div class="wel">
-<h2 data-i="w1">Bienvenidos</h2>
-<p data-i="w2">Qué alegría tenerte aquí. Preparamos este espacio con mucho cariño para compartirte todo lo que necesitas saber sobre el día en que uniremos nuestras vidas. Esperamos celebrar contigo y que este día sea tan especial para ti como lo es para nosotros.</p>
-</div>
-<h2 data-i="s0">Nuestra historia</h2>
-<p class="lead" data-i="s00">Un capítulo que apenas comienza</p>
+<h2><span class="es">Nuestra historia</span><span class="en">Our story</span></h2>
+<div class="rope"></div>
 <article class="story">
 <svg class="fl bl" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#flor"/></svg>
-<p data-i="s1">Dicen que los encuentros más bonitos no se buscan… simplemente llegan en el momento perfecto.</p>
-<p data-i="s2">El nuestro comenzó en Antigua Guatemala, entre calles empedradas, volcanes que nos miraban de lejos y una casa de oración donde, sin saberlo, Dios ya estaba escribiendo algo especial para los dos. Ahí nos cruzamos por primera vez: un saludo, una sonrisa, unas palabras sencillas… y algo en el corazón que no supimos explicar.</p>
-<p data-i="s3">Pero como toda buena historia necesita a sus cómplices, llegaron nuestros amigos. Con su cariño (y una que otra ayudadita que todavía nos hace reír), fueron acercando nuestros caminos hasta que un día, casi sin darnos cuenta, ya éramos novios.</p>
-<p data-i="s4">Desde entonces, la vida nos ha regalado muchas “cositas”: risas que no terminan, aventuras inesperadas, días buenos y otros no tanto, oraciones compartidas, sueños que empezamos a construir juntos y la certeza, cada vez más grande, de que queríamos caminar de la mano por el resto de nuestra vida.</p>
-<p class="pause" data-i="s5">Y hoy, aquí estamos.</p>
-<p data-i="s6">Con el corazón lleno de gratitud, damos el paso más importante de nuestra historia, rodeados de las personas que han sido parte de ella: familia, amigos y seres queridos que nos han acompañado, aconsejado y amado en cada etapa.</p>
-<p class="end" data-i="s7">Gracias por estar aquí. Gracias por ser parte de nuestro capítulo favorito… el que apenas comienza.</p>
+<p class="es">Dicen que los encuentros más bonitos no se buscan… simplemente llegan en el momento perfecto.</p>
+<p class="en">They say the most beautiful encounters aren’t searched for… they simply arrive at the perfect moment.</p>
+<p class="es">El nuestro comenzó en Antigua Guatemala, entre calles empedradas, volcanes que nos miraban de lejos y una casa de oración donde, sin saberlo, Dios ya estaba escribiendo algo especial para los dos. Ahí nos cruzamos por primera vez: un saludo, una sonrisa, unas palabras sencillas… y algo en el corazón que no supimos explicar.</p>
+<p class="en">Ours began in Antigua Guatemala, among cobblestone streets, volcanoes watching us from afar and a house of prayer where, without knowing it, God was already writing something special for the two of us. That’s where we first crossed paths: a hello, a smile, a few simple words… and something in our hearts we couldn’t explain.</p>
+<details>
+<summary><span class="es">Leer toda la historia</span><span class="en">Read the whole story</span></summary>
+<p class="es">Pero como toda buena historia necesita a sus cómplices, llegaron nuestros amigos. Con su cariño (y una que otra ayudadita que todavía nos hace reír), fueron acercando nuestros caminos hasta que un día, casi sin darnos cuenta, ya éramos novios.</p>
+<p class="en">But every good story needs its accomplices, and so came our friends. With their love (and a little nudge here and there that still makes us laugh), they kept bringing our paths closer until one day, almost without noticing, we were a couple.</p>
+<p class="es">Desde entonces, la vida nos ha regalado muchas “cositas”: risas que no terminan, aventuras inesperadas, días buenos y otros no tanto, oraciones compartidas, sueños que empezamos a construir juntos y la certeza, cada vez más grande, de que queríamos caminar de la mano por el resto de nuestra vida.</p>
+<p class="en">Since then, life has given us so many little gifts: endless laughter, unexpected adventures, good days and not-so-good ones, shared prayers, dreams we began building together, and the ever-growing certainty that we wanted to walk hand in hand for the rest of our lives.</p>
+<p class="pause"><span class="es">Y hoy, aquí estamos.</span><span class="en">And today, here we are.</span></p>
+<p class="es">Con el corazón lleno de gratitud, damos el paso más importante de nuestra historia, rodeados de las personas que han sido parte de ella: familia, amigos y seres queridos que nos han acompañado, aconsejado y amado en cada etapa.</p>
+<p class="en">With hearts full of gratitude, we take the most important step of our story, surrounded by the people who have been part of it: family, friends and loved ones who have walked with us, guided us and loved us through every season.</p>
+<p class="es"><em>Gracias por estar aquí. Gracias por ser parte de nuestro capítulo favorito… el que apenas comienza.</em></p>
+<p class="en"><em>Thank you for being here. Thank you for being part of our favorite chapter… the one that is just beginning.</em></p>
 <span class="sig">Diego &amp; Andrea</span>
+</details>
 </article>
 </div>
 </section>
 
 <style>
-#pedida{background:var(--deep);color:#efe8d6}
-#pedida h2{color:#faf6ec}#pedida .lead{color:#cfd9c7}
-.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 18px;max-width:1140px;margin:0 auto;scrollbar-width:thin}
-.gal img{flex:none;height:clamp(320px,58vh,460px);width:auto;max-width:86vw;object-fit:cover;border-radius:16px;scroll-snap-align:center;background:#3a5541}
+#pedida{background:#3a2a20;color:#f1e6d4;padding-bottom:70px}
+#pedida h2{color:#f7efe2}#pedida .lead{color:#d9c6ad}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 16px;max-width:1140px;margin:0 auto;scrollbar-width:thin}
+.gal img{flex:none;height:clamp(300px,54vh,430px);width:auto;max-width:86vw;object-fit:cover;border-radius:14px;scroll-snap-align:center;background:#4a3628;border:4px solid #f7efe2}
 .galnav{display:flex;justify-content:center;gap:12px;margin-top:10px}
-.galnav button{width:52px;height:52px;border-radius:50%;border:1px solid #e2bd45;background:linear-gradient(180deg,#f2d878,#e2bd45);color:#24382a;box-shadow:0 8px 20px -10px #0008;cursor:pointer;display:grid;place-items:center;transition:background .25s,border-color .25s,transform .25s}
-.galnav button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.galnav button:hover{background:#faf6ec;border-color:#faf6ec;transform:scale(1.08)}
+.galnav button{width:52px;height:52px;border-radius:50%;border:1px solid #d9b23a;background:linear-gradient(180deg,#f2d878,#e2bd45);color:#3a2a20;cursor:pointer;display:grid;place-items:center;transition:transform .25s}
+.galnav button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.galnav button:hover{transform:scale(1.08)}
 </style>
 <section id="pedida">
-<h2 data-i="p1">La pedida de mano</h2>
-<p class="lead" data-i="p2">El día que dijimos “sí” por primera vez</p>
+<h2><span class="es">La pedida de mano</span><span class="en">The proposal</span></h2>
+<div class="rope"></div>
+<p class="lead"><span class="es">El día que dijimos “sí” por primera vez</span><span class="en">The day we first said “yes”</span></p>
 <div class="gal" id="gal"><img src="img/pedida-1.jpg" alt="La pedida de mano" data-en-alt="The proposal" loading="lazy"><img src="img/pedida-2.jpg" alt="El anillo" data-en-alt="The ring" loading="lazy"><img src="img/pedida-3.jpg" alt="Ella dijo que sí" data-en-alt="She said yes" loading="lazy"><img src="img/pedida-4.jpg" alt="Celebrando con amigos" data-en-alt="Celebrating with friends" loading="lazy"><img src="img/pedida-5.jpg" alt="Nuestras manos" data-en-alt="Our hands" loading="lazy"><img src="img/pedida-6.jpg" alt="Entre lavandas" data-en-alt="Among the lavender" loading="lazy"><img src="img/pedida-7.jpg" alt="Juntos" data-en-alt="Together" loading="lazy"></div>
-<div class="galnav"><button id="gp" aria-label="Foto anterior" data-en-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button id="gn" aria-label="Foto siguiente" data-en-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="galnav"><button id="gp" type="button" data-es-label="Foto anterior" data-en-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button id="gn" type="button" data-es-label="Foto siguiente" data-en-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 </section>
 
 <style>
-#boda .t{text-align:center;font:clamp(30px,6vw,54px)/1.1 "Italiana",serif;letter-spacing:.14em;color:var(--green);margin:0}
-#boda .t small{display:block;font:clamp(40px,7vw,66px)/1.1 "Great Vibes",cursive;letter-spacing:0;color:var(--sun2)}
-.venue{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;margin-top:44px;align-items:stretch}
-.vinfo{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px}
-.vinfo h3{font:32px/1.1 "Italiana",serif;letter-spacing:.03em;margin:0 0 6px;color:var(--green)}
-.vinfo .when{font:600 19px "Cormorant Garamond",serif;color:var(--sun2);margin:0 0 18px;letter-spacing:.04em}
-.vinfo address{font-style:normal;margin-bottom:24px}
+#boda .t{text-align:center;font:clamp(28px,5.5vw,48px)/1.1 "Cinzel",serif;letter-spacing:.12em;color:var(--wine);margin:0 0 6px}
+.venue{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;margin-top:30px;align-items:stretch}
+.vinfo{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;position:relative}
+.vinfo svg.hs{position:absolute;right:20px;top:18px;width:44px;height:44px;opacity:.9}
+.vinfo h3{font:600 26px/1.15 "Cinzel",serif;margin:0 0 6px;color:var(--wine);padding-right:52px}
+.vinfo .when{font:600 19px "Cormorant Garamond",serif;color:var(--caramel);margin:0 0 14px}
+.vinfo address{font-style:normal;margin-bottom:22px}
 .go{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .go .btn{width:100%;padding:0 12px;white-space:nowrap}
-@media(max-width:480px){.go .btn{font-size:13px;letter-spacing:.1em}}
-@media(max-width:380px){.go{grid-template-columns:1fr}}
-.vpics{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;min-height:340px}
-.vpics .ph{border-radius:16px}.vpics .ph:first-child{grid-row:span 2}
-.note{font-size:14px;color:var(--soft);margin:14px 0 0}
-@media(max-width:760px){.venue{grid-template-columns:1fr}.vpics{min-height:300px}}
+@media(max-width:480px){.go .btn{font-size:12px;letter-spacing:.1em}}@media(max-width:380px){.go{grid-template-columns:1fr}}
+.vpics{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:10px;min-height:320px}
+.vpics img{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block}.vpics img:first-child{grid-row:span 2}
+@media(max-width:760px){.venue{grid-template-columns:1fr}.vpics{min-height:280px}}
 </style>
 <section id="boda">
 <div class="wrap">
-<p class="t"><small>Wedding Day</small>LÓPEZ MALDONADO</p>
+<span class="rib">WEDDING DAY</span>
+<p class="t">LÓPEZ MALDONADO</p>
 <div class="venue">
 <div class="vinfo">
+<svg class="hs" aria-hidden="true"><use href="#herradura"/></svg>
 <h3>Bonanza La Ponderosa</h3>
-<p class="when" data-i="b1">Sábado 27 de febrero de 2027 · 2:30 p. m.</p>
-<address data-i="b2">Km 86.7, Carretera Interamericana (CA-1)<br>Tecpán Guatemala, Chimaltenango<br>Guatemala</address>
+<p class="when"><span class="es">Sábado 27 de febrero de 2027 · 2:30 p. m.</span><span class="en">Saturday, February 27, 2027 · 2:30 p.m.</span></p>
+<address>Km 86.7, <span class="es">Carretera Interamericana</span><span class="en">Inter-American Highway</span> (CA-1)<br>Tecpán Guatemala, Chimaltenango</address>
 <div class="go">
 <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bonanza%20La%20Ponderosa%20Tecp%C3%A1n%20Guatemala" target="_blank" rel="noopener">Google Maps</a>
-<a class="btn sun" href="https://waze.com/ul?q=Bonanza%20La%20Ponderosa%20Tecp%C3%A1n%20Guatemala&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+<a class="btn car" href="https://waze.com/ul?q=Bonanza%20La%20Ponderosa%20Tecp%C3%A1n%20Guatemala&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
 </div>
 </div>
 <div class="vpics">
-<figure class="ph" data-src="img/lugar-1.jpg" style="margin:0"><svg class="f" aria-hidden="true"><use href="#flor"/></svg><span>Bonanza La Ponderosa</span></figure>
-<figure class="ph" data-src="img/lugar-2.jpg" style="margin:0"><svg class="f" aria-hidden="true"><use href="#flor"/></svg><span data-i="n6">Detalles</span></figure>
-<figure class="ph" data-src="img/lugar-3.jpg" style="margin:0"><svg class="f" aria-hidden="true"><use href="#flor"/></svg><span>Mesas en el jardín</span></figure>
+<img src="img/lugar-1.jpg" alt="Bonanza La Ponderosa" loading="lazy">
+<img src="img/lugar-2.jpg" alt="Detalles del lugar" data-en-alt="Venue details" loading="lazy">
+<img src="img/lugar-3.jpg" alt="Mesas en el jardín" data-en-alt="Tables in the garden" loading="lazy">
 </div>
 </div>
 </div>
 </section>
 
 <style>
-#programa{background:var(--bg2)}
-.tl{list-style:none;margin:40px auto 0;padding:0;max-width:640px;position:relative}
-.tl{--tc:80px}.tl::before{content:"";position:absolute;left:calc(var(--tc) + 37px);top:14px;bottom:14px;width:2px;background:var(--line)}
-.tl li{display:grid;grid-template-columns:var(--tc) 44px 1fr;gap:16px;align-items:center;padding:12px 0}
-.tl time{white-space:nowrap;font:600 21px "Cormorant Garamond",serif;color:var(--green);text-align:right;font-variant-numeric:lining-nums}
-.tl i{width:44px;height:44px;border-radius:50%;background:var(--c);border:2px solid var(--c);box-shadow:0 0 0 4px var(--bg2),0 6px 14px -6px #2f473580;display:grid;place-items:center;position:relative;z-index:1}
-.tl i svg{width:22px;height:22px;stroke:var(--k);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.tl b{font:24px/1.2 "Italiana",serif}
-@media(max-width:480px){.tl{--tc:64px}.tl time{font-size:17px}.tl li{gap:12px}.tl::before{left:calc(var(--tc) + 34px)}}
-.tl li:last-child b{font:32px/1.1 "Great Vibes",cursive;font-weight:400;color:var(--green)}
+#programa{background:var(--paper2)}
+.prog{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,138px),1fr));gap:12px}
+.prog li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 12px 14px;text-align:center;display:grid;justify-items:center;gap:6px}
+.prog i{width:46px;height:46px;border-radius:50%;background:var(--c);display:grid;place-items:center}
+.prog i svg{width:22px;height:22px;fill:none;stroke:#fff6e6;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.prog time{font:600 18px "Cinzel",serif;color:var(--wine);font-variant-numeric:lining-nums}
+.prog b{font-weight:600;line-height:1.25;font-size:17px}
+@media(max-width:700px){.prog li:last-child{grid-column:1/-1}}
+.prog li:last-child{background:var(--wineb);border-color:var(--wineb);color:#f7efe2}.prog li:last-child time{color:#f2d878}.prog li:last-child b{font:26px/1.1 "Great Vibes",cursive;font-weight:400}
 </style>
 <section id="programa">
 <div class="wrap">
-<h2 data-i="n4">Programa</h2>
-<p class="lead" data-i="r1">Así viviremos juntos este día</p>
-<ol class="tl" id="tl"></ol>
+<h2><span class="es">Programa</span><span class="en">Schedule</span></h2>
+<div class="rope"></div>
+<ol class="prog" id="prog"></ol>
 </div>
 </section>
 
 <style>
-.gift{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,56px);align-items:center;margin-top:30px}
-.gift .ph{aspect-ratio:4/5;border-radius:22px}
-.gift .q{font:italic 500 clamp(24px,3.4vw,30px)/1.3 "Cormorant Garamond",serif;color:var(--green);margin:0 0 18px}
-.bank{margin:26px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
-.bank{border-top:4px solid var(--sun)}.bank h3{margin:0 0 10px;font:24px "Italiana",serif;color:var(--green)}
-.bank dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0 0 16px}
-.bank dt{color:var(--soft)}.bank dd{margin:0;font-weight:500;border-bottom:1px dashed var(--line);min-height:1.6em}
-.bank .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.bank .ok{font-size:15px;color:var(--green)}
-.cash{display:flex;gap:14px;align-items:flex-start;margin-top:16px;padding:16px 20px;border-radius:16px;background:color-mix(in srgb,var(--sun) 22%,var(--bg))}
-.cash svg{width:44px;height:44px;flex:none;padding:9px;border-radius:50%;background:#2f4735;stroke:#e8c654;fill:none;stroke-width:1.8}
-.min{display:inline-block;margin-top:18px;font:21px "Italiana",serif;color:var(--green)}
-.min b{font:600 32px "Cormorant Garamond",serif;color:var(--sun2)}
-@media(max-width:760px){.gift{grid-template-columns:1fr}.gift .ph{max-width:360px;width:100%;margin:0 auto}}
+#vestimenta .intro{text-align:center;max-width:640px;margin:0 auto 26px}
+.sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 10px;max-width:640px;margin:0 auto}
+.sw div{text-align:center;font:12px/1.2 "Cinzel",serif;letter-spacing:.06em;color:var(--soft)}
+.sw span{display:block;width:min(64px,100%);aspect-ratio:1;margin:0 auto 8px;border-radius:50%;background:var(--c);box-shadow:inset 0 -6px 12px #0002,0 4px 10px -6px #3a2a2088;border:3px solid var(--card);outline:1px solid var(--line)}
+.avoid{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 16px;margin:26px auto 0;padding:14px 20px;border-radius:999px;background:color-mix(in srgb,var(--wineb) 9%,var(--card));border:1px dashed color-mix(in srgb,var(--wineb) 40%,transparent);max-width:560px;font-weight:600}
+.avoid i{width:28px;height:28px;border-radius:50%;position:relative;border:1px solid #0002;background:var(--c)}
+.avoid i::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:2px;background:#a3262e;rotate:-45deg}
+.hat{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;max-width:640px;margin:26px auto 0;padding:20px 24px;background:var(--card);border:1px solid var(--line);border-radius:20px}
+.hat svg{width:120px;height:66px}
+.hat b{display:block;font:600 21px/1.2 "Cinzel",serif;color:var(--wine);margin-bottom:4px}
+.hat p{margin:0}
+.motto{text-align:center;font:italic 500 20px "Cormorant Garamond",serif;color:var(--leather);margin:22px 0 0}
+@media(max-width:520px){.sw{grid-template-columns:repeat(3,minmax(0,1fr))}.hat{grid-template-columns:1fr;text-align:center;justify-items:center}}
 </style>
-<section id="obsequios">
+<section id="vestimenta">
 <div class="wrap">
-<h2 data-i="n5">Obsequios</h2>
+<span class="rib">COUNTRY CHIC</span>
+<h2><span class="es">Código de vestimenta</span><span class="en">Dress code</span></h2>
+<p class="intro"><span class="es">Para que nuestro día sea aún más especial y en armonía con la celebración, inspírate en esta paleta de colores:</span><span class="en">To make our day even more special and in harmony with the celebration, take inspiration from this color palette:</span></p>
+<div class="sw" id="sw"></div>
+<div class="avoid"><span class="es">Evita blanco y beige</span><span class="en">Please avoid white and beige</span><i style="--c:#fff"></i><i style="--c:#e6d6bb"></i><i style="--c:#efe4d0"></i></div>
+<div class="hat">
+<svg viewBox="0 0 200 110" aria-hidden="true"><use href="#sombrero"/></svg>
+<div><b><span class="es">¡Lleva tu sombrero vaquero!</span><span class="en">Bring your cowboy hat!</span></b>
+<p><span class="es">Botas, sombreros y cinturones western son muy bienvenidos.</span><span class="en">Boots, hats and western belts are more than welcome.</span></p></div>
+</div>
+<p class="motto"><span class="es">Vístete cómodo, vístete para celebrar el amor.</span><span class="en">Dress comfortably, dress to celebrate love.</span></p>
+</div>
+</section>
+
+<style>
+#regalo{background:var(--paper2)}
+.gift{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:center}
+.gift svg.art{width:100%;max-width:400px;height:auto;margin:0 auto;display:block}
+.gift .q{font:italic 500 clamp(22px,3vw,27px)/1.3 "Cormorant Garamond",serif;color:var(--wine);margin:0 0 6px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;border-top:4px solid var(--c)}
+.opt b{display:block;font:600 17px/1.25 "Cinzel",serif;color:var(--wine);margin-bottom:6px}
+.opt p{margin:0;font-size:17px;line-height:1.5}
+.opt dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:6px 0 12px;font-size:16px}
+.opt dt{color:var(--soft)}.opt dd{margin:0;border-bottom:1px dashed var(--line);min-height:1.5em;font-weight:600}
+.opt .btn{min-height:44px;padding:0 18px;font-size:11px}
+.opt .ok{display:block;font-size:15px;color:var(--olive);margin-top:6px;min-height:1.2em}
+.min{margin:14px 0 0;color:var(--soft)}.min b{font:600 24px "Cormorant Garamond",serif;color:var(--wine)}
+@media(max-width:820px){.gift{grid-template-columns:1fr}.gift svg.art{max-width:300px}}
+@media(max-width:520px){.opts{grid-template-columns:1fr}}
+</style>
+<section id="regalo">
+<div class="wrap">
+<h2><span class="es">Regalo</span><span class="en">Gifts</span></h2>
+<div class="rope"></div>
 <div class="gift">
-<figure class="ph" data-src="img/obsequios.jpg" style="margin:0"><svg class="f" aria-hidden="true"><use href="#flor"/></svg><span>Su foto juntos</span></figure>
+<svg class="art" viewBox="0 0 400 340" role="img" aria-label="Regalo" data-es-label="Caja de regalo con sobre" data-en-label="Gift box with an envelope">
+<ellipse cx="200" cy="318" rx="170" ry="14" fill="#3a2a2022"/>
+<rect x="100" y="160" width="220" height="150" rx="8" fill="#c49a6c"/>
+<rect x="100" y="160" width="220" height="150" rx="8" fill="url(#kraft)" opacity=".5"/>
+<rect x="84" y="128" width="252" height="42" rx="7" fill="#b3854f"/>
+<rect x="198" y="128" width="24" height="182" fill="#6e1f25"/>
+<rect x="84" y="140" width="252" height="10" fill="#8a2a31" opacity=".0"/>
+<path d="M210 128C170 84 128 96 150 122 164 136 196 132 210 128Z" fill="#6e1f25"/><path d="M210 128C250 84 292 96 270 122 256 136 224 132 210 128Z" fill="#7d252c"/>
+<path d="M206 130 188 176M214 130 236 172" stroke="#6e1f25" stroke-width="10" stroke-linecap="round"/>
+<circle cx="210" cy="128" r="11" fill="#5a171c"/>
+<path d="M100 220h220M100 226h220" stroke="#8a5a32" stroke-width="1.5" stroke-dasharray="5 4" opacity=".7"/>
+<use href="#flor" x="232" y="82" width="64" height="64"/>
+<use href="#flor" x="262" y="112" width="40" height="40"/>
+<g transform="rotate(-9 110 262)">
+<rect x="30" y="210" width="150" height="96" rx="6" fill="#fbf3e3" stroke="#d9c4a2"/>
+<path d="M30 214 105 266 180 214" fill="none" stroke="#d9c4a2" stroke-width="2"/>
+<circle cx="105" cy="262" r="15" fill="#6e1f25"/><path d="M105 270s-8-5-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 5-8 10-8 10z" fill="#e8c654"/>
+<text x="46" y="296" font-family="Great Vibes,cursive" font-size="20" fill="#7a4a2a">D &amp; A</text>
+</g>
+<path d="M330 70s-10-6-10-13a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 7-10 13-10 13z" fill="#b8773a"/>
+<path d="M70 96s-7-4-7-9a3.5 3.5 0 0 1 7-1.5A3.5 3.5 0 0 1 77 87c0 5-7 9-7 9z" fill="#6e1f25"/>
+<defs><linearGradient id="kraft" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient></defs>
+</svg>
 <div>
-<p class="q" data-i="g1">Tu presencia es, sin duda, el mejor regalo que podemos recibir.</p>
-<p data-i="g2">Si deseas tener un detalle con nosotros, hemos decidido iniciar esta nueva etapa con un fondo en efectivo que nos ayude a construir nuestros próximos sueños.</p>
-<p data-i="g3">Agradecemos profundamente tu cariño y generosidad.</p>
-<div class="bank">
-<h3 data-i="g4">Depósito o transferencia</h3>
-<dl>
-<dt data-i="g5">Banco</dt><dd id="bk-banco"></dd>
-<dt data-i="g6">Tipo de cuenta</dt><dd id="bk-tipo"></dd>
-<dt data-i="g7">No. de cuenta</dt><dd id="bk-num"></dd>
-<dt data-i="g8">A nombre de</dt><dd id="bk-nombre"></dd>
-</dl>
-<div class="row"><button class="btn sage" id="copy" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg data-i="g9">Copiar cuenta</button><span class="ok" id="copyok" aria-live="polite"></span></div>
+<p class="q"><span class="es">Tu presencia es nuestro mejor regalo.</span><span class="en">Your presence is our greatest gift.</span></p>
+<p style="margin:0"><span class="es">Si deseas tener un detalle con nosotros, iniciaremos esta nueva etapa con un fondo en efectivo para construir nuestros próximos sueños:</span><span class="en">If you’d like to give us something, we’re starting this new chapter with a cash fund to build our next dreams:</span></p>
+<div class="opts">
+<div class="opt" style="--c:#b8773a"><b><span class="es">Sobre con efectivo</span><span class="en">Cash envelope</span></b><p><span class="es">El día del evento tendremos un buzón para sobres.</span><span class="en">We’ll have an envelope box at the celebration.</span></p></div>
+<div class="opt" style="--c:#5e6434"><b><span class="es">Transferencia bancaria</span><span class="en">Bank transfer</span></b>
+<dl><dt><span class="es">Banco</span><span class="en">Bank</span></dt><dd id="bk-banco"></dd><dt><span class="es">Cuenta</span><span class="en">Account</span></dt><dd id="bk-num"></dd><dt><span class="es">Tipo</span><span class="en">Type</span></dt><dd id="bk-tipo"></dd><dt><span class="es">A nombre de</span><span class="en">Name</span></dt><dd id="bk-nombre"></dd></dl>
+<button class="btn oli" id="copy" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span class="es">Copiar cuenta</span><span class="en">Copy account</span></button>
+<span class="ok" id="copyok" aria-live="polite"></span></div>
 </div>
-<div class="cash">
-<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="8" width="26" height="17" rx="2"/><path d="M3 9l13 9 13-9"/></svg>
-<div data-i="g10"><b>Sobres en efectivo</b><br>También tendremos un buzón para sobres el día del evento.</div>
-</div>
-<p class="min" data-i="g11">Aporte mínimo: <b>Q250</b></p>
+<p class="min"><span class="es">Aporte mínimo:</span><span class="en">Minimum gift:</span> <b>Q250</b></p>
 </div>
 </div>
 </div>
 </section>
 
 <style>
-#detalles{background:var(--deep);color:#efe8d6}
-#detalles h2{color:#faf6ec}#detalles .lead{color:#cfd9c7}
-.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
-.faq article{background:#faf6ec;color:#2b3a2f;border-radius:20px;padding:26px 26px 22px}
-.faq .badge{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--c);box-shadow:0 8px 18px -10px #2f4735aa}
-.faq svg.ic{width:32px;height:32px;stroke:var(--k);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.faq h3{font:24px/1.2 "Italiana",serif;letter-spacing:.02em;margin:10px 0 8px;color:#3e5a44}
-.faq p{margin:0 0 .7em;font-size:18px}
-.faq .big{font:30px "Italiana",serif;letter-spacing:.08em;color:#c9a22c;margin:0 0 .3em}
-.sw{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 12px}
-.sw span{width:32px;height:32px;border-radius:50%;border:1px solid #0002;position:relative}
-.sw .no::after{content:"";position:absolute;left:-3px;right:-3px;top:50%;height:2px;background:#b2453a;transform:rotate(-45deg)}
-.faq .wide{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:4px 22px;align-items:start}
-.faq .wide h3{margin-top:0}
+.info{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:6px}
+.info div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center}
+.info i{width:44px;height:44px;margin:0 auto 6px;border-radius:50%;background:var(--c);display:grid;place-items:center}
+.info i svg{width:22px;height:22px;fill:none;stroke:#fff6e6;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.info b{display:block;font:600 15px/1.25 "Cinzel",serif;color:var(--wine);margin-bottom:4px}
+.info p{margin:0;font-size:16px;line-height:1.45}
+@media(max-width:820px){.info{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#confirmar{text-align:center;padding-top:20px}
+#confirmar .box{max-width:620px;margin:0 auto;background:var(--wineb);color:#f7efe2;border-radius:26px;padding:clamp(30px,5vw,46px) 24px;position:relative}
+#confirmar .box svg.r{position:absolute;width:104px;left:-30px;top:-38px}
+#confirmar h2{color:#f7efe2;margin-bottom:6px}
+#confirmar p{margin:0 auto 20px;color:#f1dcd2}
+footer{text-align:center;padding:40px 20px 70px;color:var(--soft)}
+footer svg{width:52px;height:52px}
+footer .n{font:clamp(40px,8vw,58px)/1 "Great Vibes",cursive;color:var(--wine);display:block;margin-top:4px}
+footer p{margin:6px 0 0;font:14px "Cinzel",serif;letter-spacing:.2em}
 </style>
 <section id="detalles">
 <div class="wrap">
-<h2 data-i="d0">Detalles para ti</h2>
-<p class="lead" data-i="d00">Todo lo que necesitas saber para disfrutar sin preocupaciones</p>
-<div class="faq">
-<article>
-<span class="badge" style="--c:#e8c654;--k:#2f4735"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34V18"/><path d="M20 22c-6 0-10-4-10-10 6 0 10 4 10 10z"/><path d="M20 26c5 0 9-3.5 9-9-5 0-9 3.5-9 9z"/><path d="M8 34h24"/></svg></span>
-<h3 data-i="d1">¿Cómo es el lugar?</h3>
-<p data-i="d2">Nos casamos en un jardín, rodeados de naturaleza.</p>
-<p data-i="d3">Hay espacios cómodos para caminar, pero al ser al aire libre, te recomendamos usar calzado adecuado para disfrutar sin complicaciones.</p>
-</article>
-<article>
-<span class="badge" style="--c:#5f7d5f;--k:#faf6ec"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="6"/><path d="M16 29V12h6a5 5 0 0 1 0 10h-6"/></svg></span>
-<h3 data-i="d4">¿Hay parqueo disponible?</h3>
-<p data-i="d5">El lugar cuenta con parqueo amplio y totalmente gratuito.</p>
-<p data-i="d6">Puedes llegar con tranquilidad.</p>
-</article>
-<article>
-<span class="badge" style="--c:#2f4735;--k:#e8c654"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M14 6l6 5 6-5 7 5-3 7-3-1v17H13V17l-3 1-3-7z"/></svg></span>
-<h3 data-i="d7">Código de vestimenta</h3>
-<p class="big" data-i="d8">Elegante</p>
-<p data-i="d9">Nos encantará verte en tonos oscuros, que aportan elegancia y armonía a la celebración.</p>
-<div class="sw" aria-label="Tonos sugeridos: negro, azul marino, verde bosque, vino, gris oscuro. Evitar: blanco y beige"><span style="background:#1c1c1e"></span><span style="background:#1f2c4a"></span><span style="background:#243d2c"></span><span style="background:#5a1f2a"></span><span style="background:#3d3d42"></span><span class="no" style="background:#fff"></span><span class="no" style="background:#e8dcc3"></span></div>
-<p data-i="d10">Te pedimos evitar blancos, beige y tonos similares.</p>
-</article>
-<article>
-<span class="badge" style="--c:#c9a22c;--k:#fffdf7"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M27 12a7 7 0 0 0-13 2 6 6 0 0 0-1 12h14a7 7 0 0 0 0-14z"/><path d="M14 31l-1 3M20 31l-1 3M26 31l-1 3"/></svg></span>
-<h3 data-i="d11">¿Clima?</h3>
-<p data-i="d12">El clima suele ser fresco, sobre todo al caer la tarde.</p>
-<p data-i="d13">Un abrigo ligero puede ser tu mejor aliado para disfrutar toda la velada.</p>
-</article>
-<article>
-<span class="badge" style="--c:#dfe7d6;--k:#3e5a44"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 33s-12-7-12-16a6.5 6.5 0 0 1 12-3.5A6.5 6.5 0 0 1 32 17c0 9-12 16-12 16z"/></svg></span>
-<h3 data-i="d14">Niños pequeños</h3>
-<p data-i="d15">Sabemos lo especiales que son los pequeños y cuánto los queremos, pero para esta ocasión hemos optado por una celebración solo para adultos.</p>
-<p data-i="d16">Gracias por tu comprensión y por ser parte de este momento.</p>
-</article>
+<h2><span class="es">Datos importantes</span><span class="en">Good to know</span></h2>
+<div class="rope"></div>
+<div class="info">
+<div><i style="--c:#5e6434"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 14c-4 0-6-2.5-6-6 4 0 6 2.5 6 6z"/><path d="M12 16c3 0 5-2 5-5-3 0-5 2-5 5z"/></svg></i><b><span class="es">Jardín</span><span class="en">Garden</span></b><p><span class="es">Es al aire libre: usa calzado cómodo.</span><span class="en">It’s outdoors: wear comfortable shoes.</span></p></div>
+<div><i style="--c:#b8773a"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M10 17V8h3.5a2.8 2.8 0 0 1 0 5.6H10"/></svg></i><b><span class="es">Parqueo</span><span class="en">Parking</span></b><p><span class="es">Amplio y totalmente gratuito.</span><span class="en">Plenty of space, completely free.</span></p></div>
+<div><i style="--c:#7a4a2a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8a4.5 4.5 0 0 0-8.5 1.3A3.8 3.8 0 0 0 8 17h9a4.5 4.5 0 0 0 0-9z"/></svg></i><b><span class="es">Clima fresco</span><span class="en">Cool weather</span></b><p><span class="es">Trae un abrigo ligero para la noche.</span><span class="en">Bring a light jacket for the evening.</span></p></div>
+<div><i style="--c:#6e1f25"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.2-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.8 12 20 12 20z"/></svg></i><b><span class="es">Solo adultos</span><span class="en">Adults only</span></b><p><span class="es">Gracias por tu comprensión.</span><span class="en">Thank you for understanding.</span></p></div>
 </div>
 </div>
 </section>
 
-<style>
-#confirmar{text-align:center;position:relative}
-#confirmar .box{max-width:680px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(34px,6vw,60px) 24px;position:relative}
-#confirmar .box svg.r{position:absolute;width:110px;left:-34px;top:-40px}
-#confirmar p{max-width:460px;margin:0 auto 26px}
-#confirmar .btn{min-height:58px;padding:0 38px;font-size:15px}
-footer{text-align:center;padding:50px 20px 60px;background:var(--bg2);color:var(--soft)}
-footer .ff{display:block;width:64px;height:64px;margin:0 auto 10px}
-footer .n{font:clamp(44px,8vw,64px)/1 "Great Vibes",cursive;color:var(--green);display:block}
-footer p{margin:8px 0 0;font:16px "Italiana",serif;letter-spacing:.2em}
-</style>
 <section id="confirmar">
 <div class="wrap">
 <div class="box">
 <svg class="r bl" viewBox="0 0 220 220" aria-hidden="true"><use href="#ramo"/></svg>
-<h2 data-i="f1">Confirma tu asistencia</h2>
-<p data-i="f2">Nos ayudarías muchísimo confirmando tu asistencia lo antes posible. ¡Te esperamos!</p>
-<a class="btn" href="https://form.typeform.com/to/yqP9QV8t" target="_blank" rel="noopener"><span data-i="f3">Confirmar asistencia</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<h2><span class="es">¿Nos acompañas?</span><span class="en">Will you join us?</span></h2>
+<p><span class="es">Confirma tu asistencia en un minuto.</span><span class="en">Confirm your attendance in a minute.</span></p>
+<a class="btn sun" href="https://form.typeform.com/to/yqP9QV8t" target="_blank" rel="noopener"><span class="es">Confirmar asistencia</span><span class="en">RSVP now</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true" style="stroke:#6e1f25"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
 </div>
 </section>
 <footer>
-<svg class="ff bl" viewBox="-50 -50 100 100" aria-hidden="true"><use href="#flor"/></svg>
+<svg class="bl" aria-hidden="true"><use href="#herradura"/></svg>
 <span class="n">Diego &amp; Andrea</span>
 <p>27 · 02 · 2027 · TECPÁN GUATEMALA</p>
 </footer>
 
 <script>
 {
+const $=id=>document.getElementById(id);
+let LANG=document.documentElement.lang;
+const body=document.body,intro=$('intro'),song=$('song'),mus=$('mus');
+
+// Portada + música de entrada (30 s)
+const fadeTo=(v,ms)=>{const a=song.volume,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/ms);song.volume=a+(v-a)*k;if(k<1)requestAnimationFrame(f);};requestAnimationFrame(f);};
+const setMus=()=>mus.classList.toggle('on',!song.paused);
+song.addEventListener('play',setMus);song.addEventListener('pause',setMus);song.addEventListener('ended',setMus);
+const start=()=>{
+ intro.classList.add('out');setTimeout(()=>{intro.style.display='none'},900);
+ body.classList.add("ready");mus.classList.add('show');
+ song.volume=0;song.currentTime=0;const p=song.play();if(p&&p.catch)p.catch(()=>{});fadeTo(.85,1200);
+};
+$('open').addEventListener('click',start);
+mus.addEventListener('click',()=>{if(song.paused){if(song.ended||song.currentTime>=song.duration-.2)song.currentTime=0;song.volume=.85;song.play().catch(()=>{});}else song.pause();});
+if(!document.documentElement.classList.contains('js'))body.classList.add("ready");
+
+// Programa
+const ic={llegada:'<path d="M3 13l2-5h11l3 5v4H3z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="16" cy="17.5" r="1.6"/>',ceremonia:'<circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M10 6l2-2 2 2"/>',fotos:'<path d="M4 8h3l2-2h6l2 2h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',baile:'<path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="16" r="2"/>',cena:'<path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v8M7 7h4M17 3c-2 2-2 6 0 8v10"/>',juegos:'<path d="M12 21c-4 0-7-3-7-7 0-3 2-5 4-6 0 2 1 3 3 3s3-1 3-3c2 1 4 3 4 6 0 4-3 7-7 7z"/><path d="M12 11V4"/>',vida:'<path d="M12 20s-7-4.2-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.8 12 20 12 20z"/>'};
+const prog=[['2:30','Llegada de invitados','Guest arrival','llegada','#b8773a'],['3:00','Ceremonia','Ceremony','ceremonia','#6e1f25'],['4:30','Sesión de fotos','Photo session','fotos','#5e6434'],['5:00','Hora de baile','Let’s dance','baile','#7a4a2a'],['6:30','Cena','Dinner','cena','#b08a2a'],['7:30','Juegos y ramo','Games & bouquet','juegos','#3f4a2a'],['8:30','Comienza una vida juntos','A life together begins','vida','']];
+$('prog').innerHTML=prog.map(([t,es,en,k,c])=>`<li><i style="--c:${c||'#e2bd45'}"><svg viewBox="0 0 24 24" aria-hidden="true" ${c?'':'style="stroke:#6e1f25"'}>${ic[k]}</svg></i><time>${t} pm</time><b><span class="es">${es}</span><span class="en">${en}</span></b></li>`).join('');
+
+// Paleta de vestimenta
+const pal=[['Arena','Sand','#d6b48a'],['Fendi','Fendi','#ad9583'],['Caramelo','Caramel','#b8773a'],['Marrón café','Coffee brown','#5a3a24'],['Terracota','Terracotta','#a9502f'],['Verde oliva','Olive green','#6b6b32'],['Verde musgo','Moss green','#3f4a2a'],['Gris oxford','Charcoal','#4a4a4e'],['Dorado (detalles)','Gold (accents)','#c9a24a'],['Negro','Black','#1c1a19']];
+$('sw').innerHTML=pal.map(([es,en,c])=>`<div><span style="--c:${c}"></span><b class="es" style="font-weight:400">${es}</b><b class="en" style="font-weight:400">${en}</b></div>`).join('');
+
 // Datos bancarios: completar aquí
 const banco={banco:"",tipo:"",num:"",nombre:""};
-for(const k in banco){const el=document.getElementById('bk-'+k);if(el)el.textContent=banco[k];}
-const ok=document.getElementById('copyok');
+for(const k in banco){const el=$('bk-'+k);if(el)el.textContent=banco[k];}
 const MSG={es:{soon:'Número de cuenta disponible pronto',ok:'¡Copiado!',copy:'Cópialo: ',open:'Abrir menú',close:'Cerrar menú',title:'Andrea & Diego · Nuestra boda'},en:{soon:'Account number coming soon',ok:'Copied!',copy:'Copy it: ',open:'Open menu',close:'Close menu',title:'Andrea & Diego · Our wedding'}};
-document.getElementById('copy').addEventListener('click',async()=>{
- const m=MSG[LANG];if(!banco.num){ok.textContent=m.soon;return;}
- try{await navigator.clipboard.writeText(banco.num);ok.textContent=m.ok;}catch(e){ok.textContent=m.copy+banco.num;}
-});
+const ok=$('copyok');
+$('copy').addEventListener('click',async()=>{const m=MSG[LANG];if(!banco.num){ok.textContent=m.soon;return;}try{await navigator.clipboard.writeText(banco.num);ok.textContent=m.ok;}catch(e){ok.textContent=m.copy+banco.num;}});
 
-const ic={
- llegada:'<path d="M4 9h10v6H4zM14 11h3l3 3v1h-6"/><circle cx="7" cy="16.5" r="1.5"/><circle cx="16.5" cy="16.5" r="1.5"/>',
- ceremonia:'<circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M10 6l2-2 2 2"/>',
- coctel:'<path d="M5 5h14l-7 8zM12 13v7M8 20h8"/>',
- baile:'<path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="16" r="2"/>',
- cena:'<path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v8M7 7h4M17 3c-2 2-2 6 0 8v10"/>',
- juegos:'<path d="M12 21c-4 0-7-3-7-7 0-3 2-5 4-6 0 2 1 3 3 3s3-1 3-3c2 1 4 3 4 6 0 4-3 7-7 7z"/><path d="M12 11V4"/>',
- vida:'<path d="M12 20s-7-4.2-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.8 12 20 12 20z"/>'
-};
-const prog=[['2:30','Llegada de los invitados','Guest arrival','llegada','#e8c654','#2f4735'],['3:00','Ceremonia','Ceremony','ceremonia','#5f7d5f','#faf6ec'],['4:30','Cóctel y boquitas','Cocktail hour','coctel','#c9a22c','#fffdf7'],['5:00','Hora de baile','Let’s dance','baile','#2f4735','#e8c654'],['6:30','Cena','Dinner','cena','#e8c654','#2f4735'],['7:30','Juegos y lanzamiento del ramo','Games & bouquet toss','juegos','#5f7d5f','#faf6ec'],['8:30','Comienza una vida juntos','A life together begins','vida','#2f4735','#e8c654']];
-const renderProg=l=>{document.getElementById('tl').innerHTML=prog.map(([t,es,en,k,c,f])=>`<li><time>${t} pm</time><i style="--c:${c};--k:${f}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg></i><b>${l==='en'?en:es}</b></li>`).join('');};
-
-// Fotos: se muestran solas cuando existan los archivos en img/
-for(const f of document.querySelectorAll('.ph[data-src]')){
- const im=new Image();im.onload=()=>{f.style.backgroundImage=`url("${f.dataset.src}")`;f.classList.add('has');};im.src=f.dataset.src;
-}
-
-const gal=document.getElementById('gal');
-const step=d=>gal.scrollBy({left:d*Math.min(gal.clientWidth*.8,420),behavior:'smooth'});
-document.getElementById('gp').addEventListener('click',()=>step(-1));
-document.getElementById('gn').addEventListener('click',()=>step(1));
+// Galería
+const gal=$('gal');const step=d=>gal.scrollBy({left:d*Math.min(gal.clientWidth*.8,420),behavior:'smooth'});
+$('gp').addEventListener('click',()=>step(-1));$('gn').addEventListener('click',()=>step(1));
 gal.tabIndex=0;gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);});
 
 // Menú
-const nav=document.getElementById('nav'),bg=document.getElementById('burger');
+const nav=$('nav'),bg=$('burger');
 const setMenu=o=>{nav.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?MSG[LANG].close:MSG[LANG].open);};
 bg.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
 for(const l of document.querySelectorAll('#menu a'))l.addEventListener('click',()=>setMenu(false));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
 const onScroll=()=>nav.classList.toggle('sc',scrollY>8);onScroll();addEventListener('scroll',onScroll,{passive:true});
 const links=[...document.querySelectorAll('#menu a:not(.btn)')];
-const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){for(const l of links)l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id);}},{rootMargin:'-45% 0px -50% 0px'});
+const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)for(const l of links)l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id);},{rootMargin:'-45% 0px -50% 0px'});
 for(const l of links){const t=document.querySelector(l.getAttribute('href'));if(t)spy.observe(t);}
 
-// Girasoles que florecen al aparecer
-const bloom=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');bloom.unobserve(e.target);}},{threshold:.4});
-for(const f of document.querySelectorAll('.bl'))bloom.observe(f);
-if(matchMedia('(prefers-reduced-motion: reduce)').matches)for(const v of document.querySelectorAll('svg'))v.pauseAnimations&&v.pauseAnimations();
-
-// Idiomas
-const EN={"n1": "Our story", "n2": "Photos", "n3": "The wedding", "n4": "Schedule", "n5": "Gifts", "n6": "Details", "n7": "RSVP", "h1": "We’re getting married!", "h2": "FEBRUARY · 27 · 2027", "h3": "Counting down to the big day", "c1": "days", "c2": "hours", "c3": "minutes", "c4": "seconds", "w1": "Welcome", "w2": "We’re so happy you’re here. We made this little corner with lots of love to share everything you need to know about the day we join our lives. We can’t wait to celebrate with you, and we hope this day is as special for you as it is for us.", "s0": "Our story", "s00": "A chapter that is just beginning", "s1": "They say the most beautiful encounters aren’t searched for… they simply arrive at the perfect moment.", "s2": "Ours began in Antigua Guatemala, among cobblestone streets, volcanoes watching us from afar and a house of prayer where, without knowing it, God was already writing something special for the two of us. That’s where we first crossed paths: a hello, a smile, a few simple words… and something in our hearts we couldn’t explain.", "s3": "But every good story needs its accomplices, and so came our friends. With their love (and a little nudge here and there that still makes us laugh), they kept bringing our paths closer until one day, almost without noticing, we were a couple.", "s4": "Since then, life has given us so many little gifts: endless laughter, unexpected adventures, good days and not-so-good ones, shared prayers, dreams we began building together, and the ever-growing certainty that we wanted to walk hand in hand for the rest of our lives.", "s5": "And today, here we are.", "s6": "With hearts full of gratitude, we take the most important step of our story, surrounded by the people who have been part of it: family, friends and loved ones who have walked with us, guided us and loved us through every season.", "s7": "Thank you for being here. Thank you for being part of our favorite chapter… the one that is just beginning.", "p1": "The proposal", "p2": "The day we first said “yes”", "b1": "Saturday, February 27, 2027 · 2:30 p.m.", "b2": "Km 86.7, Inter-American Highway (CA-1)<br>Tecpán Guatemala, Chimaltenango<br>Guatemala", "r1": "How we’ll spend this day together", "g1": "Your presence is, without a doubt, the best gift we could ever receive.", "g2": "If you’d like to give us something, we’ve decided to begin this new chapter with a cash fund that will help us build our next dreams.", "g3": "We are deeply grateful for your love and generosity.", "g4": "Bank deposit or transfer", "g5": "Bank", "g6": "Account type", "g7": "Account number", "g8": "Account holder", "g9": "Copy account", "g10": "<b>Cash envelopes</b><br>We’ll also have an envelope box at the celebration.", "g11": "Minimum gift: <b>Q250</b>", "d0": "Details for you", "d00": "Everything you need to know to enjoy the day worry-free", "d1": "What is the venue like?", "d2": "We’re getting married in a garden, surrounded by nature.", "d3": "There are comfortable areas to walk, but since it’s outdoors, we recommend suitable footwear so you can enjoy it with ease.", "d4": "Is there parking?", "d5": "The venue has plenty of parking, completely free.", "d6": "Come and go with peace of mind.", "d7": "Dress code", "d8": "Formal", "d9": "We’d love to see you in dark tones, which bring elegance and harmony to the celebration.", "d10": "Please avoid white, beige and similar shades.", "d11": "Weather?", "d12": "It’s usually cool, especially as the evening sets in.", "d13": "A light jacket may be your best friend for enjoying the whole evening.", "d14": "Little ones", "d15": "We know how special little ones are and how much we love them, but for this occasion we’ve chosen an adults-only celebration.", "d16": "Thank you for understanding and for being part of this moment.", "f1": "Kindly RSVP", "f2": "It would help us so much if you confirm your attendance as soon as possible. We can’t wait to see you!", "f3": "Confirm attendance"};
-const tEls=[...document.querySelectorAll('[data-i]')],ES={};for(const e of tEls)ES[e.dataset.i]=e.innerHTML;
-const aEls=[...document.querySelectorAll('[data-en-alt],[data-en-label]')];for(const e of aEls){e.dataset.esAlt=e.getAttribute('alt')||'';e.dataset.esLabel=e.getAttribute('aria-label')||'';}
+// Idioma (alt y etiquetas accesibles)
+const aEls=[...document.querySelectorAll('[data-en-alt],[data-en-label]')];
+for(const e of aEls){if(e.dataset.enAlt)e.dataset.esAlt=e.getAttribute('alt')||'';if(e.dataset.enLabel&&!e.dataset.esLabel)e.dataset.esLabel=e.getAttribute('aria-label')||'';}
 const setLang=(l,save)=>{
  LANG=l;document.documentElement.lang=l;document.title=MSG[l].title;
- for(const e of tEls)e.innerHTML=(l==='en'?EN:ES)[e.dataset.i];
  for(const e of aEls){if(e.dataset.enAlt)e.alt=l==='en'?e.dataset.enAlt:e.dataset.esAlt;if(e.dataset.enLabel)e.setAttribute('aria-label',l==='en'?e.dataset.enLabel:e.dataset.esLabel);}
  bg.setAttribute('aria-label',nav.classList.contains('open')?MSG[l].close:MSG[l].open);
  for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===l);
- renderProg(l);ok.textContent='';
- if(save)try{localStorage.setItem('lang',l)}catch(e){}
- document.documentElement.classList.remove('tr');
+ ok.textContent='';if(save)try{localStorage.setItem('lang',l)}catch(e){}
 };
 for(const b of document.querySelectorAll('.lang button'))b.addEventListener('click',()=>setLang(b.dataset.l,true));
 setLang(LANG);
 
-// Pétalos del hero
-const pet=document.getElementById('petals');
-pet.innerHTML=Array.from({length:14},()=>{const s=7+Math.random()*9;return `<i style="left:${Math.random()*100}%;--s:${s.toFixed(1)}px;--x:${(Math.random()*120-60).toFixed(0)}px;--d:${(9+Math.random()*9).toFixed(1)}s;--w:${(-Math.random()*16).toFixed(1)}s"></i>`}).join('');
+// Girasoles y herraduras que aparecen al hacer scroll
+const bloom=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');bloom.unobserve(e.target);}},{threshold:.4});
+for(const f of document.querySelectorAll('.bl'))bloom.observe(f);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)for(const v of document.querySelectorAll('svg'))v.pauseAnimations&&v.pauseAnimations();
+
+// Pétalos
+$('petals').innerHTML=Array.from({length:12},()=>{const s=7+Math.random()*9;return `<i style="left:${Math.random()*100}%;--s:${s.toFixed(1)}px;--x:${(Math.random()*120-60).toFixed(0)}px;--d:${(9+Math.random()*9).toFixed(1)}s;--w:${(-Math.random()*16).toFixed(1)}s"></i>`}).join('');
 
 // Cuenta regresiva: 27 feb 2027, 3:00 p. m. hora de Guatemala (UTC-6)
 const boda=new Date('2027-02-27T15:00:00-06:00').getTime();
-const $=id=>document.getElementById(id);
 const tick=()=>{let ms=Math.max(0,boda-Date.now());const d=Math.floor(ms/864e5);ms-=d*864e5;const h=Math.floor(ms/36e5);ms-=h*36e5;const m=Math.floor(ms/6e4);const s=Math.floor((ms-m*6e4)/1e3);
  $('d').textContent=d;$('h').textContent=String(h).padStart(2,'0');$('m').textContent=String(m).padStart(2,'0');$('s').textContent=String(s).padStart(2,'0');};
 tick();setInterval(tick,1000);
