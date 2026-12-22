@@ -389,6 +389,7 @@ body.ready .arch .r1,body.ready .arch .r2{animation:bloomin 1.6s cubic-bezier(.2
 .opt p{margin:0;font-size:17px;line-height:1.5}
 .opt dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:6px 0 12px;font-size:16px}
 .opt dt{color:var(--soft)}.opt dd{margin:0;border-bottom:1px dashed var(--line);min-height:1.5em;font-weight:600}
+.bank{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:12px 0 14px;font-size:17px}.bank dt{color:var(--soft)}.bank dd{margin:0;font-weight:600}.bank .num{font:600 20px "Cormorant Garamond",serif;letter-spacing:.06em;color:var(--green);font-variant-numeric:lining-nums}
 .opt .btn{min-height:44px;padding:0 18px;font-size:11px}
 .opt .ok{display:block;font-size:15px;color:var(--sage);margin-top:6px;min-height:1.2em}
 @media(max-width:820px){.gift{grid-template-columns:1fr}.gift svg.art{max-width:300px}}
@@ -427,7 +428,10 @@ body.ready .arch .r1,body.ready .arch .r2{animation:bloomin 1.6s cubic-bezier(.2
 <p style="margin:0"><span class="es">Si deseas tener un detalle con nosotros, iniciaremos esta nueva etapa con un fondo en efectivo para construir nuestros próximos sueños.</span><span class="en">If you’d like to give us something, we’re starting this new chapter with a cash fund to build our next dreams.</span></p>
 <div class="opts">
 <div class="opt" style="--c:#c9a22c"><b><span class="es">Sobre con efectivo</span><span class="en">Cash envelope</span></b><p><span class="es">El día del evento tendremos un buzón para sobres.</span><span class="en">We’ll have an envelope box at the celebration.</span></p></div>
-<div class="opt" style="--c:#5f7d5f"><b><span class="es">Transferencia</span><span class="en">Bank transfer</span></b><p><span class="es">El día del evento también puedes hacernos una transferencia.</span><span class="en">On the day of the event you can also send us a bank transfer.</span></p></div>
+<div class="opt" style="--c:#5f7d5f"><b><span class="es">Transferencia</span><span class="en">Bank transfer</span></b><p><span class="es">El día del evento también puedes hacernos una transferencia.</span><span class="en">On the day of the event you can also send us a bank transfer.</span></p>
+<dl class="bank"><dt><span class="es">Banco</span><span class="en">Bank</span></dt><dd>Banrural</dd><dt><span class="es">Tipo</span><span class="en">Type</span></dt><dd><span class="es">Monetaria</span><span class="en">Checking</span></dd><dt><span class="es">Cuenta</span><span class="en">Account</span></dt><dd class="num" id="acct">3219007441</dd></dl>
+<button class="btn sage" id="copy" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span class="es">Copiar cuenta</span><span class="en">Copy account</span></button>
+<span class="ok" id="copyok" aria-live="polite"></span></div>
 
 </div>
 </div>
@@ -517,6 +521,10 @@ const pal=[['Arena','Sand','#d8b98c'],['Fendi','Fendi','#ad9584'],['Caramelo','C
 $('sw').innerHTML=pal.map(([es,en,c])=>`<div><span style="--c:${c}"></span><b class="es" style="font-weight:600">${es}</b><b class="en" style="font-weight:600">${en}</b></div>`).join('');
 
 const MSG={es:{open:'Abrir menú',close:'Cerrar menú',title:'Andrea & Diego · Nuestra boda'},en:{open:'Open menu',close:'Close menu',title:'Andrea & Diego · Our wedding'}};
+
+// Copiar número de cuenta
+const ok=$('copyok'),num=$('acct').textContent.trim();
+$('copy').addEventListener('click',async()=>{const es=LANG==='es';try{await navigator.clipboard.writeText(num);ok.textContent=es?'¡Copiado!':'Copied!';}catch(e){ok.textContent=(es?'Cópialo: ':'Copy it: ')+num;}setTimeout(()=>{ok.textContent=''},3000);});
 
 // Galería
 const gal=$('gal');const step=d=>gal.scrollBy({left:d*Math.min(gal.clientWidth*.8,420),behavior:'smooth'});
